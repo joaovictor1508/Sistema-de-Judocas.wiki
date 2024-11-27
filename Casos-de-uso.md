@@ -625,7 +625,7 @@
         4. O Sistema exibe os dados da Entidade a ser atualizada;<br>
         5. O Secretário fornece os novos dados da Entidade;<br>
         6. O Secretário seleciona a opção “Atualizar Dados”;<br>
-        7. O Sistema confirma a atualização dos dados da Entidade.
+        7. O Sistema confirma a atualização dos dados da Entidade.<br>
       </td>
     </tr>
     <tr>
