@@ -19,7 +19,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> Secretário <br> <strong>Secundário:</strong> Aluno, Professor</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -67,13 +67,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>O Sistema emite carteira de filiado</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>
-        E1-1. Usabilidade<br>
-        E1-2. Confiabilidade
-      </td>
-    </tr>
   </tbody>
 </table>
 
@@ -90,7 +83,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> Secretário <br> <strong>Secundário:</strong> Aluno, Professor</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -145,13 +138,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>O Sistema confirma a atualização dos dados do Aluno.</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>
-        E1-1. Usabilidade<br>
-        E1-2. Confiabilidade
-      </td>
-    </tr>
   </tbody>
 </table>
 
@@ -203,15 +189,14 @@
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
-      <td>[Preencher com o fluxo alternativo, se houver]</td>
+      <td>
+5a. O secretário desiste de excluir o registro do aluno.<br/>
+5.a.1 O secretário seleciona a opção de cancelar exclusão devido a algum tipo de engano.<br/>
+</td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
-      <td>[Preencher com as pós-condições]</td>
-    </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
+      <td>O sistema exclui o registro do aluno selecionado.</td>
     </tr>
   </tbody>
 </table>
@@ -231,7 +216,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> Secretário</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -275,12 +260,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>O Sistema retorna a lista de alunos encontrados ou uma mensagem de erro.</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>
-        E1-1. Performance
-      </td>
-    </tr>
   </tbody>
 </table>
 
@@ -297,7 +276,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> Secretário<br><strong>Secundário:</strong> Professor</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -356,13 +335,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>O Sistema confirma a filiação do Professor e emite o número de filiado.</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>
-        E1-1. Usabilidade<br>
-        E1-2. Confiabilidade
-      </td>
-    </tr>
   </tbody>
 </table>
 
@@ -379,7 +351,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> Secretário<br><strong>Secundário:</strong> Professor</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -434,13 +406,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>Os dados do Professor são atualizados no sistema.</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>
-        E1-1. Usabilidade<br>
-        E1-2. Confiabilidade
-      </td>
-    </tr>
   </tbody>
 </table>
 
@@ -486,10 +451,6 @@
     <tr>
       <td><strong>Pós-condições</strong></td>
       <td>[Preencher com as pós-condições]</td>
-    </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
     </tr>
   </tbody>
 </table>
@@ -551,10 +512,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>O sistema retorna a lista de professores com os dados fornecidos, ou a mensagem de erro caso não encontre nenhum resultado.</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>E1-1. Performance</td>
-    </tr>
   </tbody>
 </table>
 
@@ -600,10 +557,6 @@
     <tr>
       <td><strong>Pós-condições</strong></td>
       <td>[Preencher com as pós-condições]</td>
-    </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
     </tr>
   </tbody>
 </table>
@@ -673,10 +626,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>O sistema confirma a atualização dos dados da entidade.</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>E1-1. Usabilidade<br>E1-2. Integridade de Dados</td>
-    </tr>
   </tbody>
 </table>
 
@@ -722,10 +671,6 @@
     <tr>
       <td><strong>Pós-condições</strong></td>
       <td>[Preencher com as pós-condições]</td>
-    </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
     </tr>
   </tbody>
 </table>
@@ -783,10 +728,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>O sistema retorna a lista de entidades encontradas ou uma mensagem indicando que nenhuma foi localizada.</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>E1-1. Performance</td>
-    </tr>
   </tbody>
 </table>
 
@@ -832,10 +773,6 @@
     <tr>
       <td><strong>Pós-condições</strong></td>
       <td>[Preencher com as pós-condições]</td>
-    </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
     </tr>
   </tbody>
 </table>
@@ -883,10 +820,6 @@
       <td><strong>Pós-condições</strong></td>
       <td>[Preencher com as pós-condições]</td>
     </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
-    </tr>
   </tbody>
 </table>
 
@@ -932,10 +865,6 @@
     <tr>
       <td><strong>Pós-condições</strong></td>
       <td>[Preencher com as pós-condições]</td>
-    </tr>
-    <tr>
-      <td><strong>Requisitos não-funcionais relacionados</strong></td>
-      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
     </tr>
   </tbody>
 </table>
