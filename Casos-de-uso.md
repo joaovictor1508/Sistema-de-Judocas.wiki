@@ -6,3 +6,925 @@
 ![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/4bb86038-3da5-49a0-b269-7491885b4e80)
 
 ---
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC001 - Adicionar Aluno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>Registra dados do aluno no sistema</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> Secretário <br> <strong>Secundário:</strong> Aluno, Professor</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>Baixo</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>
+        1. O secretário está com o sistema iniciado na tela principal.<br>
+        2. A taxa de filiação já foi paga;
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação;</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>
+        1. O Aluno ou Professor solicita filiação de um aluno;<br>
+        2. O Secretário seleciona a opção “Cadastrar Aluno” do sistema;<br>
+        3. O Sistema exibe a tela de cadastro de alunos;<br>
+        4. O Aluno ou Professor fornece os dados do aluno a ser cadastrado;<br>
+        5. O Secretário insere os dados do Aluno no sistema;<br>
+        6. O Secretário seleciona a opção “Confirmar Cadastro”;<br>
+        7. O Sistema confirma a filiação do Aluno e fornece o número de filiado;
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>
+        6.a Dados inválidos foram fornecidos<br>
+        6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>
+        6.a.2 Retorna para o passo 3.<br><br>
+        6.b Dados obrigatórios não foram fornecidos<br>
+        6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>
+        6.b.2 Retorna para o passo 3.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>O Sistema emite carteira de filiado</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>
+        E1-1. Usabilidade<br>
+        E1-2. Confiabilidade
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC002 - Atualizar Aluno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>Atualiza os dados pessoais de um aluno previamente cadastrado no sistema.</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> Secretário <br> <strong>Secundário:</strong> Aluno, Professor</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>Baixo</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>
+        1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema;<br>
+        2. O secretário está com o sistema iniciado na tela principal.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>Mudanças nos dados pessoais do Aluno são notificados ao Secretário por Professor ou Aluno.</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>
+        1. O Secretário seleciona a opção “Atualizar Aluno” no sistema;<br>
+        2. O Sistema exibe a tela de atualização de alunos;<br>
+        3. O Secretário fornece ao sistema o número de registro do Aluno a ser atualizado;<br>
+        4. O Sistema exibe os dados do Aluno a ser atualizado;<br>
+        5. O Secretário fornece os novos dados do Aluno;<br>
+        6. O Secretário seleciona a opção “Atualizar Dados”;<br>
+        7. O Sistema confirma a atualização dos dados do Aluno;
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>
+        3.a. O Secretário não sabe o número de registro do Aluno<br>
+        3.a.1 O Secretário seleciona a opção “Procurar Aluno”<br>
+        3.a.2 O Sistema mostra a tela de busca de alunos;<br>
+        3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;<br>
+        3.a.4 O Secretário seleciona a opção “Buscar”;<br>
+        3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando.<br>
+        3.a.6 O Secretário seleciona o Aluno que está procurando<br><br>
+        6.a Dados inválidos foram fornecidos<br>
+        6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>
+        6.a.2 Retorna para o passo 3.<br><br>
+        6.b Dados obrigatórios não foram fornecidos<br>
+        6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>
+        6.b.2 Retorna para o passo 3.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>O Sistema confirma a atualização dos dados do Aluno.</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>
+        E1-1. Usabilidade<br>
+        E1-2. Confiabilidade
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC003 - Apagar Aluno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>[Preencher com a descrição do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>[Preencher com a prioridade]</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>[Preencher com o nível de risco]</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>[Preencher com as pre-condições e suposições]</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>[Preencher com o fluxo alternativo, se houver]</td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>[Preencher com as pós-condições]</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC004 - Buscar Aluno</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>Pesquisa por alunos cadastrados no sistema.</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> Secretário</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>Baixo</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>
+        1. Já existem alunos cadastrados no sistema;<br>
+        2. O secretário já sabe qual aluno vai buscar e algumas informações sobre ele;<br>
+        3. O secretário está com o sistema iniciado na tela principal.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>O Secretário necessita dos dados de um aluno; Atualização de aluno.</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>
+        1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema;<br>
+        2. O Sistema exibe a tela de busca de alunos;<br>
+        3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;<br>
+        4. O Secretário seleciona a opção “Buscar”;<br>
+        5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>
+        4.a O Sistema não encontrou nenhum Aluno com os dados informados<br>
+        4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;<br>
+        4.a.2 Retorna para o passo 2.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>O Sistema retorna a lista de alunos encontrados ou uma mensagem de erro.</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>
+        E1-1. Performance
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC005 - Adicionar Professor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>Registra um professor no sistema.</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> Secretário<br><strong>Secundário:</strong> Professor</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>Baixo</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>
+        1. O secretário está com o sistema iniciado na tela principal;<br>
+        2. O Professor foi autorizado pela Federação para ministrar aulas de judô.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>O Professor solicita ao secretário sua filiação.</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>
+        1. O Professor solicita seu cadastro;<br>
+        2. O Secretário seleciona a opção “Cadastrar Professor” no sistema;<br>
+        3. O Sistema exibe a tela de cadastro de professores;<br>
+        4. Se o Professor já tem registro no Sistema como Aluno:<br>
+        &nbsp;&nbsp;&nbsp;4.1 O Secretário seleciona a opção “Buscar Filiado”;<br>
+        &nbsp;&nbsp;&nbsp;4.2 O Sistema mostra a tela de busca de filiados;<br>
+        &nbsp;&nbsp;&nbsp;4.3 O Secretário informa os dados que sabe sobre o Professor;<br>
+        &nbsp;&nbsp;&nbsp;4.4 O Secretário seleciona a opção “Buscar”;<br>
+        &nbsp;&nbsp;&nbsp;4.5 O Sistema mostra uma lista de possíveis Professores;<br>
+        &nbsp;&nbsp;&nbsp;4.6 O Secretário seleciona o professor que está procurando;<br>
+        5. Senão:<br>
+        &nbsp;&nbsp;&nbsp;5.1 O Secretário insere os dados do Professor no Sistema;<br>
+        6. O Secretário insere as Entidades em que o professor ministra aulas;<br>
+        7. O Secretário seleciona a opção “Confirmar Cadastro”;<br>
+        8. O Sistema confirma o cadastro do Professor e informa o número de filiado do mesmo.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>
+        4.4.a O Sistema não encontra nenhum Professor<br>
+        &nbsp;&nbsp;&nbsp;4.4.a.1 O Sistema informa que não encontrou nenhum resultado para aquela busca;<br>
+        &nbsp;&nbsp;&nbsp;4.4.a.2 Retorna para o passo 4.2<br>
+        7.a Dados inválidos foram fornecidos<br>
+        &nbsp;&nbsp;&nbsp;7.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>
+        &nbsp;&nbsp;&nbsp;7.a.2 Retorna para o passo 3.<br>
+        7.b Dados obrigatórios não foram fornecidos<br>
+        &nbsp;&nbsp;&nbsp;7.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>
+        &nbsp;&nbsp;&nbsp;7.b.2 Retorna para o passo 3.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>O Sistema confirma a filiação do Professor e emite o número de filiado.</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>
+        E1-1. Usabilidade<br>
+        E1-2. Confiabilidade
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC006 - Atualizar Professor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>Atualiza os dados pessoais de um professor previamente cadastrado no sistema.</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> Secretário<br><strong>Secundário:</strong> Professor</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>Baixo</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>
+        1. O Secretário sabe o número de registro do Professor, ou sabe outras informações para que possa localizá-lo no sistema;<br>
+        2. O Secretário está com o sistema iniciado na tela principal.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>Mudanças nos dados pessoais do Professor são notificados ao Secretário pelo mesmo.</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>
+        1. O Secretário seleciona a opção “Atualizar Professor” no sistema;<br>
+        2. O Sistema exibe a tela de atualização de professores;<br>
+        3. O Secretário fornece ao sistema o número de registro do Professor a ser atualizado;<br>
+        4. O Sistema exibe os dados do Professor a ser atualizado;<br>
+        5. O Secretário fornece os novos dados do Professor;<br>
+        6. O Secretário seleciona a opção “Atualizar Dados”;<br>
+        7. O Sistema confirma a atualização dos dados do Professor.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>
+        3.a O Secretário não sabe o número de registro do Professor<br>
+        &nbsp;&nbsp;&nbsp;3.a.1 O Secretário seleciona a opção “Procurar Professor”;<br>
+        &nbsp;&nbsp;&nbsp;3.a.2 O Sistema mostra a tela de busca de professores;<br>
+        &nbsp;&nbsp;&nbsp;3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;<br>
+        &nbsp;&nbsp;&nbsp;3.a.4 O Secretário seleciona a opção “Buscar”;<br>
+        &nbsp;&nbsp;&nbsp;3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando;<br>
+        &nbsp;&nbsp;&nbsp;3.a.6 O Secretário seleciona o Professor que está procurando;<br>
+        6.a Dados inválidos foram fornecidos<br>
+        &nbsp;&nbsp;&nbsp;6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>
+        &nbsp;&nbsp;&nbsp;6.a.2 Retorna para o passo 3.<br>
+        6.b Dados obrigatórios não foram fornecidos<br>
+        &nbsp;&nbsp;&nbsp;6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>
+        &nbsp;&nbsp;&nbsp;6.b.2 Retorna para o passo 3.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>Os dados do Professor são atualizados no sistema.</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>
+        E1-1. Usabilidade<br>
+        E1-2. Confiabilidade
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC007 - Apagar Professor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>[Preencher com a descrição do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>[Preencher com a prioridade]</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>[Preencher com o nível de risco]</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>[Preencher com as pre-condições e suposições]</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>[Preencher com o fluxo alternativo, se houver]</td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>[Preencher com as pós-condições]</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC008 - Buscar Professor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>Pesquisa por professores cadastrados no sistema</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> Secretário</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>Baixo</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>
+        1. Já existem professores cadastrados no sistema;<br>
+        2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;<br>
+        3. O secretário está com o sistema iniciado na tela principal.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>O Secretário necessita dos dados de um professor; Atualização de professor.</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>
+        1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;<br>
+        2. O Sistema exibe a tela de busca de professores;<br>
+        3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;<br>
+        4. O Secretário seleciona a opção “Buscar”;<br>
+        5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>
+        4.a O Sistema não encontrou nenhum Professor com os dados informados<br>
+        &nbsp;&nbsp;&nbsp;4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;<br>
+        &nbsp;&nbsp;&nbsp;4.a.2 Retorna para o passo 2.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>O sistema retorna a lista de professores com os dados fornecidos, ou a mensagem de erro caso não encontre nenhum resultado.</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>E1-1. Performance</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC009 - Adicionar Entidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>[Preencher com a descrição do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>[Preencher com a prioridade]</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>[Preencher com o nível de risco]</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>[Preencher com as pre-condições e suposições]</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>[Preencher com o fluxo alternativo, se houver]</td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>[Preencher com as pós-condições]</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC010 – Atualizar Entidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>Atualiza os dados de uma Entidade previamente cadastrada no sistema.</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> Secretário</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>Baixo</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>1. O Secretário está com o sistema iniciado na tela principal.</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>Mudanças nos dados da Entidade são notificados ao Secretário.</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>
+        1. O Secretário seleciona a opção “Atualizar Entidade” no sistema;<br>
+        2. O Sistema exibe a tela de atualização de entidades;<br>
+        3. O Secretário fornece ao sistema o número de registro da Entidade a ser atualizada;<br>
+        4. O Sistema exibe os dados da Entidade a ser atualizada;<br>
+        5. O Secretário fornece os novos dados da Entidade;<br>
+        6. O Secretário seleciona a opção “Atualizar Dados”;<br>
+        7. O Sistema confirma a atualização dos dados da Entidade.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>
+        3.a. O Secretário não sabe o número de registro da Entidade<br>
+        &nbsp;&nbsp;&nbsp;3.a.1 O Secretário seleciona a opção “Procurar Entidade”;<br>
+        &nbsp;&nbsp;&nbsp;3.a.2 O Sistema mostra a tela de busca de entidades;<br>
+        &nbsp;&nbsp;&nbsp;3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;<br>
+        &nbsp;&nbsp;&nbsp;3.a.4 O Secretário seleciona a opção “Buscar”;<br>
+        &nbsp;&nbsp;&nbsp;3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando;<br>
+        &nbsp;&nbsp;&nbsp;3.a.6 O Secretário seleciona a Entidade que está procurando.<br><br>
+        6.a Dados inválidos foram fornecidos<br>
+        &nbsp;&nbsp;&nbsp;6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>
+        &nbsp;&nbsp;&nbsp;6.a.2 Retorna para o passo 3.<br><br>
+        6.b Dados obrigatórios não foram fornecidos<br>
+        &nbsp;&nbsp;&nbsp;6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>
+        &nbsp;&nbsp;&nbsp;6.b.2 Retorna para o passo 3.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>O sistema confirma a atualização dos dados da entidade.</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>E1-1. Usabilidade<br>E1-2. Integridade de Dados</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC011 - Apagar Entidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>[Preencher com a descrição do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>[Preencher com a prioridade]</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>[Preencher com o nível de risco]</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>[Preencher com as pre-condições e suposições]</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>[Preencher com o fluxo alternativo, se houver]</td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>[Preencher com as pós-condições]</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC012 – Buscar Entidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>Pesquisa por entidades cadastradas no sistema</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> Secretário</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>Baixo</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>1. Já existem entidades cadastradas no sistema;<br>2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;<br>3. O secretário está com o sistema iniciado na tela principal.</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>O Secretário necessita dos dados de uma entidade; Atualização de entidade;</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>
+        1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;<br>
+        2. O Sistema exibe a tela de busca de entidades;<br>
+        3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;<br>
+        4. O Secretário seleciona a opção “Buscar”;<br>
+        5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>
+        4.a O Sistema não encontrou nenhuma Entidade com os dados informados<br>
+        &nbsp;&nbsp;&nbsp;4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;<br>
+        &nbsp;&nbsp;&nbsp;4.a.2 Retorna para o passo 2.
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>O sistema retorna a lista de entidades encontradas ou uma mensagem indicando que nenhuma foi localizada.</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>E1-1. Performance</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC013 - Emitir Relatórios</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>[Preencher com a descrição do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>[Preencher com a prioridade]</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>[Preencher com o nível de risco]</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>[Preencher com as pre-condições e suposições]</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>[Preencher com o fluxo alternativo, se houver]</td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>[Preencher com as pós-condições]</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC014 - Emitir de Carteira de Filiado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>[Preencher com a descrição do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>[Preencher com a prioridade]</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>[Preencher com o nível de risco]</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>[Preencher com as pre-condições e suposições]</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>[Preencher com o fluxo alternativo, se houver]</td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>[Preencher com as pós-condições]</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
+    </tr>
+  </tbody>
+</table>
+
+<table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
+  <thead>
+    <tr>
+      <th colspan="2" style="background-color: #f2f2f2; text-align: center; font-size: 18px;">UC015 - Relatório de aniversariantes do mês</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Descrição</strong></td>
+      <td>[Preencher com a descrição do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Ator(es)</strong></td>
+      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade</strong></td>
+      <td>[Preencher com a prioridade]</td>
+    </tr>
+    <tr>
+      <td><strong>Risco</strong></td>
+      <td>[Preencher com o nível de risco]</td>
+    </tr>
+    <tr>
+      <td><strong>Pre-condições / Suposições</strong></td>
+      <td>[Preencher com as pre-condições e suposições]</td>
+    </tr>
+    <tr>
+      <td><strong>Trigger</strong></td>
+      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo de Eventos</strong></td>
+      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+    </tr>
+    <tr>
+      <td><strong>Fluxo Alternativo</strong></td>
+      <td>[Preencher com o fluxo alternativo, se houver]</td>
+    </tr>
+    <tr>
+      <td><strong>Pós-condições</strong></td>
+      <td>[Preencher com as pós-condições]</td>
+    </tr>
+    <tr>
+      <td><strong>Requisitos não-funcionais relacionados</strong></td>
+      <td>[Preencher com os requisitos não-funcionais relacionados]</td>
+    </tr>
+  </tbody>
+</table>
