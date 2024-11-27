@@ -44,13 +44,12 @@
     <tr>
       <td><strong>Fluxo Principal</strong></td>
       <td>
-        1. O Aluno ou Professor solicita filiação de um aluno;<br>
-        2. O Secretário seleciona a opção “Cadastrar Aluno” do sistema;<br>
-        3. O Sistema exibe a tela de cadastro de alunos;<br>
-        4. O Aluno ou Professor fornece os dados do aluno a ser cadastrado;<br>
-        5. O Secretário insere os dados do Aluno no sistema;<br>
-        6. O Secretário seleciona a opção “Confirmar Cadastro”;<br>
-        7. O Sistema confirma a filiação do Aluno e fornece o número de filiado;
+        1. O Secretário seleciona a opção “Novo Aluno” do sistema;<br>
+        2. O Sistema exibe a tela de cadastro de alunos;<br>
+        3. O Aluno ou Professor fornece os dados do aluno a ser cadastrado;<br>
+        4. O Secretário insere os dados do Aluno no sistema;<br>
+        5. O Secretário seleciona a opção “Cadastrar”;<br>
+        6. O Sistema exibe que o novo aluno foi cadastrado com sucesso;<br>
       </td>
     </tr>
     <tr>
@@ -108,12 +107,12 @@
     <tr>
       <td><strong>Fluxo Principal</strong></td>
       <td>
-        1. O Secretário seleciona a opção “Atualizar Aluno” no sistema;<br>
+        1. O Secretário seleciona a opção “Editar Aluno” no sistema;<br>
         2. O Sistema exibe a tela de atualização de alunos;<br>
-        3. O Secretário fornece ao sistema o número de registro do Aluno a ser atualizado;<br>
+        3. O Secretário fornece ao sistema o número de registro do aluno a ser atualizado ou seleciona o registro do aluno;<br>
         4. O Sistema exibe os dados do Aluno a ser atualizado;<br>
         5. O Secretário fornece os novos dados do Aluno;<br>
-        6. O Secretário seleciona a opção “Atualizar Dados”;<br>
+        6. O Secretário seleciona a opção “Atualizar”;<br>
         7. O Sistema confirma a atualização dos dados do Aluno;
       </td>
     </tr>
@@ -240,11 +239,11 @@
     </tr>
     <tr>
       <td><strong>Fluxo Principal</strong></td>      <td>
-        1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema;<br>
+        1. O Secretário seleciona a opção “Buscar Aluno” no sistema;<br>
         2. O Sistema exibe a tela de busca de alunos;<br>
-        3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;<br>
+        3. O Secretário fornece ao sistema o número de registro do aluno;<br>
         4. O Secretário seleciona a opção “Buscar”;<br>
-        5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando.
+        5. O sistema exibe o aluno referente à aquele número de registro.<br>
       </td>
     </tr>
     <tr>
