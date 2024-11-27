@@ -133,14 +133,21 @@
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Cadastrar Professor”.</li>
+    <li>Selecionar a opção “Novo Professor”.</li>
+    <li>Selecionar que deseja cadastrar um novo professoor.</li>
     <li>Inserir os dados do professor.</li>
     <li>Confirmar o cadastro.</li>
-  </ol>
-  <li><strong>Entrada:</strong> Dados válidos do professor.</li>
-  <li><strong>Saída Esperada:</strong> Mensagem de sucesso.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+ </ol>
 </ul>
+
+<p><strong>Entrada:</strong> Dados válidos do professor</p>
+<img src="https://github.com/user-attachments/assets/44cace71-64d8-48a7-b3ab-93426c381efb" alt="Dados de entrada professor">
+
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso.</p>
+<p><strong>Saída Obtida:</strong></p>
+<img src="https://github.com/user-attachments/assets/fd623932-e7f7-40fc-a75c-a9e527324b57" alt="Resultado da busca">
+
+<p><strong>Status:</strong> ✅ (Aprovado)</p>
 
 <hr>
 
@@ -150,15 +157,22 @@
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Atualizar Professor”.</li>
+    <li>Selecionar a opção “Editar Professor”.</li>
     <li>Informar o número de registro do professor.</li>
     <li>Atualizar os dados desejados.</li>
     <li>Confirmar a atualização.</li>
-  </ol>
-  <li><strong>Entrada:</strong> Dados atualizados do professor.</li>
-  <li><strong>Saída Esperada:</strong> Confirmação da atualização.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+ </ol>
 </ul>
+
+<p><strong>Entrada:</strong> Dados válidos do professor</p>
+<img src="https://github.com/user-attachments/assets/83be2d43-2d29-480b-9c9d-0ef14c574c39" alt="Dados de busca professor">
+
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Seguindo o fluxo, a busca por número de registro não funcionou corretamente, parando o fluxo neste ponto abaixo</strong></p>
+<img src="https://github.com/user-attachments/assets/e00153d7-ddaa-4016-81fe-1470e19799a8" alt="Resultado da busca">
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
