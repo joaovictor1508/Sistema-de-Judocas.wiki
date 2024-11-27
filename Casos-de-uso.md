@@ -418,7 +418,7 @@
   <tbody>
     <tr>
       <td><strong>Descrição</strong></td>
-      <td>[Preencher com a descrição do caso de uso]</td>
+      <td>Caso de uso a qual o ator apaga um professor do sistema.</td>
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
@@ -426,31 +426,45 @@
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
-      <td>[Preencher com a prioridade]</td>
+      <td>Média</td>
     </tr>
     <tr>
       <td><strong>Risco</strong></td>
-      <td>[Preencher com o nível de risco]</td>
+      <td>Alta</td>
     </tr>
     <tr>
       <td><strong>Pre-condições / Suposições</strong></td>
-      <td>[Preencher com as pre-condições e suposições]</td>
+      <td>
+        1. O Secretário sabe alguma informação do Professor para ser possível apaga-lo do sistema.<br>
+        2. Necessário que o sistema tenha professores cadastrados.
+      </td>
     </tr>
     <tr>
       <td><strong>Trigger</strong></td>
-      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
-    </tr>
+      <td>O Professor ou federação solicita ao secretário desligamento do Professor.</td>
+    </tr>l
     <tr>
       <td><strong>Fluxo de Eventos</strong></td>
-      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+      <td>
+1. O secretário clica na opção de "Excluir Professor" no sistema.<br/>
+2. O sistema mostra uma tela para que o secretário possa selecionar o professor que seja apagar do sistema.<br/>
+3. O secretário seleciona o professor que deseja apagar.<br/>
+4. O sistema exibe uma tela de confirmação de ação.<br/>
+5. O secretário confirma que deseja apagar o professor do sistema.<br/>
+6. O sistema apaga o professor do sistema.<br/>
+7. O sistema mostra uma mensagem de sucesso para o secretário.<br/>
+</td>
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
-      <td>[Preencher com o fluxo alternativo, se houver]</td>
+      <td>
+5a. O secretário desiste de excluir o registro do professor.<br/>
+5.a.1 O secretário seleciona a opção de cancelar exclusão devido a algum tipo de engano.<br/>
+</td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
-      <td>[Preencher com as pós-condições]</td>
+      <td>O sistema exclui o registro do professor selecionado.</td>
     </tr>
   </tbody>
 </table>
