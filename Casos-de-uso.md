@@ -538,7 +538,7 @@
   <tbody>
     <tr>
       <td><strong>Descrição</strong></td>
-      <td>[Preencher com a descrição do caso de uso]</td>
+      <td>Adiciona uma nova entidade ao sistema.</td>
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
@@ -546,27 +546,42 @@
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
-      <td>[Preencher com a prioridade]</td>
+      <td>Média</td>
     </tr>
     <tr>
       <td><strong>Risco</strong></td>
-      <td>[Preencher com o nível de risco]</td>
+      <td>Médio</td>
     </tr>
     <tr>
       <td><strong>Pre-condições / Suposições</strong></td>
-      <td>[Preencher com as pre-condições e suposições]</td>
+      <td>1. A entidade a ser cadastrada necessita ser do ramo de judô.</td>
     </tr>
     <tr>
       <td><strong>Trigger</strong></td>
-      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+      <td>O Secretário necessita dos dados de uma entidade de judô.</td>
     </tr>
     <tr>
       <td><strong>Fluxo de Eventos</strong></td>
-      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+      <td>
+1. O secretário seleciona a opção de "Cadastrar Entidade".<br/>
+2. O sistema exibe uma tela de cadastro para preenchimento dos dados da nova entidade.<br/>
+3. O secretário preenche o formulário de cadastro com os dados da entidade.<br/>
+4. O secretário seleciona a opção para salvar o novo cadastro.<br/>
+5. O sistema salva o novo cadastro da entidade.<br/>
+6. O sistema informa ao secretário que a nova entidade foi cadastrada com sucesso.<br/>
+</td>
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
-      <td>[Preencher com o fluxo alternativo, se houver]</td>
+      <td>
+4.a. O secretário desiste do novo cadastro.<br/>
+4.a.1 O secretário seleciona a opção cancelar o novo cadastro.<br/>
+
+5.b. O secretário informa dados incorretos no cadastro da nova entidade.
+5.b.1 O sistema informa ao secretário que existem dados incorretos.<br/>
+5. O sistema salva o novo cadastro da entidade.<br/>
+6. O sistema informa ao secretário que a nova entidade foi cadastrada com sucesso.<br/>
+</td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
