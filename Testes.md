@@ -9,7 +9,7 @@
 
 <h2>🚦 <strong>Casos de Teste</strong></h2>
 
-<h3><strong>UC001 - Adicionar Aluno</strong></h3>
+<h3><strong>UC001 - Adicionar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo de cadastro de um novo aluno.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -35,7 +35,7 @@
 
 <hr>
 
-<h3><strong>UC002 - Atualizar Aluno</strong></h3>
+<h3><strong>UC002 - Atualizar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente.</li>
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
@@ -62,7 +62,7 @@
 
 <hr>
 
-<h3><strong>UC003 - Apagar Aluno</strong></h3>
+<h3><strong>UC003 - Apagar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de um aluno cadastrado.</li>
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
@@ -127,7 +127,7 @@
 <hr>
 
 
-<h3><strong>UC005 - Adicionar Professor</strong></h3>
+<h3><strong>UC005 - Adicionar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo de cadastro de um novo professor.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -151,7 +151,7 @@
 
 <hr>
 
-<h3><strong>UC006 - Atualizar Professor</strong></h3>
+<h3><strong>UC006 - Atualizar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente.</li>
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
@@ -176,7 +176,7 @@
 
 <hr>
 
-<h3><strong>UC007 - Apagar Professor</strong></h3>
+<h3><strong>UC007 - Apagar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de um professor cadastrado.</li>
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
@@ -192,7 +192,7 @@
 
 <hr>
 
-<h3><strong>UC008 - Buscar Professor</strong></h3>
+<h3><strong>UC008 - Buscar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de professores cadastrados no sistema.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter professores cadastrados.</li>
@@ -209,7 +209,7 @@
 
 <hr>
 
-<h3><strong>UC009 - Adicionar Entidade</strong></h3>
+<h3><strong>UC009 - Adicionar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o cadastro de uma nova entidade.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -226,7 +226,7 @@
 
 <hr>
 
-<h3><strong>UC010 - Atualizar Entidade</strong></h3>
+<h3><strong>UC010 - Atualizar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de uma entidade existente.</li>
   <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrada.</li>
@@ -244,7 +244,7 @@
 
 <hr>
 
-<h3><strong>UC011 - Apagar Entidade</strong></h3>
+<h3><strong>UC011 - Apagar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de uma entidade cadastrada.</li>
   <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrada.</li>
@@ -260,7 +260,7 @@
 
 <hr>
 
-<h3><strong>UC012 - Buscar Entidade</strong></h3>
+<h3><strong>UC012 - Buscar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de entidades cadastradas no sistema.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter entidades cadastradas.</li>
@@ -277,7 +277,7 @@
 
 <hr>
 
-<h3><strong>UC013 - Emitir Relatórios</strong></h3>
+<h3><strong>UC013 - Emitir Relatórios - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a funcionalidade de emissão de relatórios.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter acesso a dados suficientes.</li>
@@ -294,7 +294,7 @@
 
 <hr>
 
-<h3><strong>UC014 - Emitir Carteira de Filiado</strong></h3>
+<h3><strong>UC014 - Emitir Carteira de Filiado - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a emissão da carteira de filiação.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter o filiado cadastrado.</li>
@@ -311,7 +311,7 @@
 
 <hr>
 
-<h3><strong>UC015 - Relatório de Aniversariantes do Mês</strong></h3>
+<h3><strong>UC015 - Relatório de Aniversariantes do Mês - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a geração de relatório com os aniversariantes do mês.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter informações de data de nascimento.</li>
