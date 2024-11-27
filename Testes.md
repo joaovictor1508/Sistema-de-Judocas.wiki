@@ -287,10 +287,16 @@
     <li>Escolher o tipo de relatório.</li>
     <li>Confirmar a geração do relatório.</li>
   </ol>
-  <li><strong>Entrada:</strong> Tipo de relatório e filtros.</li>
-  <li><strong>Saída Esperada:</strong> Relatório gerado com sucesso.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong></p>
+<img src="https://github.com/user-attachments/assets/51ee3991-ee56-47a0-8f07-f1ed8d00ecbb" alt="Opções de relatórios.">
+
+<p><strong>Saída Esperada:</strong> Geração do relatório gerado.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Nenhuma das opções de relatórios funcionam!</strong></p>
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
@@ -304,10 +310,16 @@
     <li>Informar o número de filiação.</li>
     <li>Confirmar a emissão.</li>
   </ol>
-  <li><strong>Entrada:</strong> Número de filiação.</li>
-  <li><strong>Saída Esperada:</strong> Carteira emitida com sucesso.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong></p>
+<img src="https://github.com/user-attachments/assets/8abf37a9-07b8-460e-bac3-5e5b4d6e8b81" alt="Opções de relatórios.">
+
+<p><strong>Saída Esperada:</strong> Carteira de afiliado.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Não existe a opção para emitir a carteira de afiliado!</strong></p>
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
@@ -320,10 +332,16 @@
     <li>Selecionar a opção “Relatório de Aniversariantes”.</li>
     <li>Confirmar o mês desejado.</li>
   </ol>
-  <li><strong>Entrada:</strong> Mês desejado.</li>
-  <li><strong>Saída Esperada:</strong> Relatório gerado com os aniversariantes.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong></p>
+<img src="https://github.com/user-attachments/assets/892a530a-650f-4e5c-b678-fe340d780395" alt="Opção de relatório dos aniversariantes.">
+
+<p><strong>Saída Esperada:</strong> Relatório dos aniversariantes.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Ao clicar no botão não acontece nada!</strong></p>
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
