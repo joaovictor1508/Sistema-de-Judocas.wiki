@@ -164,31 +164,42 @@
   <tbody>
     <tr>
       <td><strong>Descrição</strong></td>
-      <td>[Preencher com a descrição do caso de uso]</td>
+      <td>Caso de uso a qual o ator apaga um aluno do sistema.</td>
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
-      <td>[Preencher com a prioridade]</td>
+      <td>Média</td>
     </tr>
     <tr>
       <td><strong>Risco</strong></td>
-      <td>[Preencher com o nível de risco]</td>
+      <td>Alta</td>
     </tr>
     <tr>
       <td><strong>Pre-condições / Suposições</strong></td>
-      <td>[Preencher com as pre-condições e suposições]</td>
+      <td>
+        1. O Secretário sabe alguma informação do Aluno para ser possível apaga-lo do sistema.<br>
+        2. Necessário que o sistema tenha alunos cadastrados.
+      </td>
     </tr>
     <tr>
       <td><strong>Trigger</strong></td>
-      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
-    </tr>
+      <td>O Aluno ou Professor solicita ao secretário desligamento do Aluno.</td>
+    </tr>l
     <tr>
       <td><strong>Fluxo de Eventos</strong></td>
-      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+      <td>
+1. O secretário clica na opção de "Excluir Aluno" no sistema.<br/>
+2. O sistema mostra uma tela para que o secretário possa selecionar o aluno que seja apagar do sistema.<br/>
+3. O secretário seleciona o aluno que deseja apagar.<br/>
+4. O sistema exibe uma tela de confirmação de ação.<br/>
+5. O secretário confirma que deseja apagar o aluno do sistema.<br/>
+6. O sistema apaga o aluno do sistema.<br/>
+7. O sistema mostra uma mensagem de sucesso para o secretário.<br/>
+</td>
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
