@@ -422,7 +422,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -468,7 +468,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> Secretário</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -528,7 +528,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -574,7 +574,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> Secretário</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -642,7 +642,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -688,7 +688,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> Secretário</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -744,7 +744,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -790,7 +790,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
@@ -836,7 +836,7 @@
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
-      <td><strong>Primário:</strong> [Preencher com o ator primário]</td>
+      <td>Secretário</td>
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
