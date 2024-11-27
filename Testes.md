@@ -15,14 +15,23 @@
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Cadastrar Aluno”.</li>
-    <li>Inserir os dados do aluno.</li>
-    <li>Confirmar o cadastro.</li>
+    <li>O Secretário seleciona a opção “Novo Aluno” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de alunos;</li>
+    <li>O Aluno ou Professor fornece os dados do aluno a ser cadastrado;</li>
+    <li>O Secretário insere os dados do Aluno no sistema;</li>
+    <li>O Secretário seleciona a opção “Cadastrar”;</li>
+    <li>O Sistema exibe que o novo aluno foi cadastrado com sucesso;</li>
   </ol>
-  <li><strong>Entrada:</strong> Dados válidos do aluno.</li>
-  <li><strong>Saída Esperada:</strong> Mensagem de sucesso.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong> Dados válidos do aluno</p>
+<img src="https://github.com/user-attachments/assets/bb337c4b-3dbc-43f7-83f1-6bd586b31d2e" alt="Dados válidos do aluno">
+
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso</p>
+<p><strong>Saída Obtida:</strong></p>
+<img src="https://github.com/user-attachments/assets/3b86155a-63b1-4323-818c-3e4648568801" alt="Aluno salvo com sucesso">
+
+<p><strong>Status:</strong> ✅ (Aprovado)</p>
 
 <hr>
 
@@ -32,15 +41,24 @@
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Atualizar Aluno”.</li>
-    <li>Informar o número de registro do aluno.</li>
-    <li>Atualizar os dados desejados.</li>
-    <li>Confirmar a atualização.</li>
+    <li>O Secretário seleciona a opção “Editar Aluno” no sistema;</li>
+    <li>O Sistema exibe a tela de atualização de alunos;</li>
+    <li>O Secretário fornece ao sistema o número de registro do aluno a ser atualizado ou seleciona o registro do aluno;</li>
+    <li>O Sistema exibe os dados do Aluno a ser atualizado;</li>
+    <li>O Secretário fornece os novos dados do Aluno;</li>
+    <li>O Secretário seleciona a opção “Atualizar”;</li>
+    <li>O Sistema confirma a atualização dos dados do Aluno;</li>
   </ol>
-  <li><strong>Entrada:</strong> Dados atualizados do aluno.</li>
-  <li><strong>Saída Esperada:</strong> Confirmação da atualização.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong> Dados válidos para atualização</p>
+<img src="https://github.com/user-attachments/assets/cecd34c7-ac28-4fd8-8995-5c8f3cc4c49a" alt="Dados válidos para atualização">
+
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso</p>
+<p><strong>Saída Obtida:</strong></p>
+<img src="https://github.com/user-attachments/assets/3caa5787-8291-403c-98bd-18f5c5180a28" alt="Atualização de aluno">
+
+<p><strong>Status:</strong> ✅ (Aprovado)</p>
 
 <hr>
 
@@ -53,29 +71,61 @@
     <li>Selecionar a opção “Apagar Aluno”.</li>
     <li>Confirmar a exclusão.</li>
   </ol>
-  <li><strong>Entrada:</strong> Número de registro do aluno.</li>
-  <li><strong>Saída Esperada:</strong> Confirmação da exclusão.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong> Dados válidos do aluno</p>
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</p>
 
 <hr>
 
-<h3><strong>UC004 - Buscar Aluno</strong></h3>
+<h3><strong>UC004 - Buscar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de alunos cadastrados no sistema.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter alunos cadastrados.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
     <li>Selecionar a opção “Buscar Aluno”.</li>
-    <li>Inserir os dados de busca.</li>
+    <li>Inserir número de registro para busca do aluno.</li>
     <li>Confirmar a busca.</li>
   </ol>
-  <li><strong>Entrada:</strong> Dados parciais ou completos do aluno.</li>
-  <li><strong>Saída Esperada:</strong> Lista de alunos correspondentes.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
 
+<p><strong>Entrada:</strong> Dados válidos do aluno</p>
+<img src="https://github.com/user-attachments/assets/976b9aeb-3198-405b-b7eb-82c616789d64" alt="Busca por número de registro">
+
+<p><strong>Saída Esperada:</strong> Filtragem do aluno referente ao número de registro digitado.</p>
+<p><strong>Saída Obtida:</strong></p>
+<img src="https://github.com/user-attachments/assets/c2e81ff3-5dee-4822-9aeb-91d542de3f41" alt="Resultado da busca">
+
+<p><strong>Status:</strong> ✅ (Aprovado)</p>
+
 <hr>
+
+<h3><strong>UC004 - Buscar Aluno - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a busca de alunos cadastrados no sistema.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter alunos cadastrados.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Buscar Aluno”.</li>
+    <li>Inserir nome do aluno para realizar a busca.</li>
+    <li>Confirmar a busca.</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados válidos do aluno</p>
+<img src="https://github.com/user-attachments/assets/3d9ec848-6513-41e1-886f-571ba57e15da" alt="Busca por nome do aluno">
+
+<p><strong>Saída Esperada:</strong> Filtragem do aluno referente ao nome do registro digitado.</p>
+<p><strong>Saída Obtida:</strong></p>
+<img src="https://github.com/user-attachments/assets/de2b8536-33d4-4887-9bd0-ddcb095b8c47" alt="Resultado da busca">
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
 
 <h3><strong>UC005 - Adicionar Professor</strong></h3>
 <ul>
