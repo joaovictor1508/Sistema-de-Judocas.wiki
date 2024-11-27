@@ -41,7 +41,7 @@
       <td>O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação;</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
+      <td><strong>Fluxo Principal</strong></td>
       <td>
         1. O Aluno ou Professor solicita filiação de um aluno;<br>
         2. O Secretário seleciona a opção “Cadastrar Aluno” do sistema;<br>
@@ -105,7 +105,7 @@
       <td>Mudanças nos dados pessoais do Aluno são notificados ao Secretário por Professor ou Aluno.</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
+      <td><strong>Fluxo Principal</strong></td>
       <td>
         1. O Secretário seleciona a opção “Atualizar Aluno” no sistema;<br>
         2. O Sistema exibe a tela de atualização de alunos;<br>
@@ -176,8 +176,7 @@
       <td>O Aluno ou Professor solicita ao secretário desligamento do Aluno.</td>
     </tr>l
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
 1. O secretário clica na opção de "Excluir Aluno" no sistema.<br/>
 2. O sistema mostra uma tela para que o secretário possa selecionar o aluno que seja apagar do sistema.<br/>
 3. O secretário seleciona o aluno que deseja apagar.<br/>
@@ -239,8 +238,7 @@
       <td>O Secretário necessita dos dados de um aluno; Atualização de aluno.</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
         1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema;<br>
         2. O Sistema exibe a tela de busca de alunos;<br>
         3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;<br>
@@ -298,8 +296,7 @@
       <td>O Professor solicita ao secretário sua filiação.</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
         1. O Professor solicita seu cadastro;<br>
         2. O Secretário seleciona a opção “Cadastrar Professor” no sistema;<br>
         3. O Sistema exibe a tela de cadastro de professores;<br>
@@ -373,8 +370,7 @@
       <td>Mudanças nos dados pessoais do Professor são notificados ao Secretário pelo mesmo.</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
         1. O Secretário seleciona a opção “Atualizar Professor” no sistema;<br>
         2. O Sistema exibe a tela de atualização de professores;<br>
         3. O Secretário fornece ao sistema o número de registro do Professor a ser atualizado;<br>
@@ -444,8 +440,7 @@
       <td>O Professor ou federação solicita ao secretário desligamento do Professor.</td>
     </tr>l
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
 1. O secretário clica na opção de "Excluir Professor" no sistema.<br/>
 2. O sistema mostra uma tela para que o secretário possa selecionar o professor que seja apagar do sistema.<br/>
 3. O secretário seleciona o professor que deseja apagar.<br/>
@@ -505,8 +500,7 @@
       <td>O Secretário necessita dos dados de um professor; Atualização de professor.</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
         1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;<br>
         2. O Sistema exibe a tela de busca de professores;<br>
         3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;<br>
@@ -561,8 +555,7 @@
       <td>O Secretário necessita dos dados de uma entidade de judô.</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
 1. O secretário seleciona a opção de "Cadastrar Entidade".<br/>
 2. O sistema exibe uma tela de cadastro para preenchimento dos dados da nova entidade.<br/>
 3. O secretário preenche o formulário de cadastro com os dados da entidade.<br/>
@@ -624,8 +617,7 @@
       <td>Mudanças nos dados da Entidade são notificados ao Secretário.</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
         1. O Secretário seleciona a opção “Atualizar Entidade” no sistema;<br>
         2. O Sistema exibe a tela de atualização de entidades;<br>
         3. O Secretário fornece ao sistema o número de registro da Entidade a ser atualizada;<br>
@@ -695,8 +687,7 @@
       <td>O Solicitação ao secretário para desligamento de uma entidade.</td>
     </tr>l
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
 1. O secretário clica na opção de "Excluir Entidade" no sistema.<br/>
 2. O sistema mostra uma tela para que o secretário possa selecionar a entidade que seja apagar do sistema.<br/>
 3. O secretário seleciona a entidade que deseja apagar.<br/>
@@ -752,8 +743,7 @@
       <td>O Secretário necessita dos dados de uma entidade; Atualização de entidade;</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
         1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;<br>
         2. O Sistema exibe a tela de busca de entidades;<br>
         3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;<br>
@@ -785,7 +775,7 @@
   <tbody>
     <tr>
       <td><strong>Descrição</strong></td>
-      <td>[Preencher com a descrição do caso de uso]</td>
+      <td>Caso de uso no qual o ator solicita que o sistema gere relatórios.</td>
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
@@ -793,31 +783,35 @@
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
-      <td>[Preencher com a prioridade]</td>
+      <td>Baixa</td>
     </tr>
     <tr>
       <td><strong>Risco</strong></td>
-      <td>[Preencher com o nível de risco]</td>
+      <td>Baixo</td>
     </tr>
     <tr>
       <td><strong>Pre-condições / Suposições</strong></td>
-      <td>[Preencher com as pre-condições e suposições]</td>
+      <td></td>
     </tr>
     <tr>
       <td><strong>Trigger</strong></td>
-      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+      <td>Necessidade de gerar relatórios.</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+      <td><strong>Fluxo Principal</strong></td>
+      <td>
+1. O secretário seleciona a opção de "Emitir Relatórios".<br/>
+2. O sistema exibe os relatórios disponíveis.<br/>
+3. O secretário seleciona o relatório que deseja.<br/>
+4. O secretário confirma a impressão.<br/>
+5. O sistema gera o relatório selecionado.<br/></td>
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
-      <td>[Preencher com o fluxo alternativo, se houver]</td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
-      <td>[Preencher com as pós-condições]</td>
+      <td>Relatório gerado pelo sistema.</td>
     </tr>
   </tbody>
 </table>
@@ -831,7 +825,7 @@
   <tbody>
     <tr>
       <td><strong>Descrição</strong></td>
-      <td>[Preencher com a descrição do caso de uso]</td>
+      <td>O sistema emite a carteira de filiado para alunos e professores</td>
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
@@ -839,31 +833,39 @@
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
-      <td>[Preencher com a prioridade]</td>
+      <td>Média</td>
     </tr>
     <tr>
       <td><strong>Risco</strong></td>
-      <td>[Preencher com o nível de risco]</td>
+      <td>Baixo</td>
     </tr>
     <tr>
       <td><strong>Pre-condições / Suposições</strong></td>
-      <td>[Preencher com as pre-condições e suposições]</td>
+      <td>1. O aluno ou professor deve ter um registro no sistema.</td>
     </tr>
     <tr>
       <td><strong>Trigger</strong></td>
-      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+      <td>Necessidade de gerar uma carteira de filiado</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+      <td><strong>Fluxo Principal</strong></td>      <td>
+1. O secretário seleciona a opção para "Emitir Carteira de Filiado".<br/>
+2. O sistema exibe a tela para selecionar o registro de aluno ou professor.<br/>
+3. O secretário seleciona o registro desejado para emissão da carteira de filiado.<br/>
+4. O secretário confirma que deseja emitir a carteira de filiado para aquele registro.<br/>
+5. O sistema gera a carteira de filiado.<br/>
+</td>
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
-      <td>[Preencher com o fluxo alternativo, se houver]</td>
+      <td>
+5.a. Dados faltantes no cadastro".<br/>
+5.a.1 O sistema informa que existem dados faltantes ou incorretos no cadastro para a emissão da carteira de filiação.<br/>
+</td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
-      <td>[Preencher com as pós-condições]</td>
+      <td>Carteira de filiado gerada.</td>
     </tr>
   </tbody>
 </table>
@@ -900,8 +902,8 @@
       <td>[Preencher com o gatilho que dispara o caso de uso]</td>
     </tr>
     <tr>
-      <td><strong>Fluxo de Eventos</strong></td>
-      <td>[Preencher com o fluxo de eventos do caso de uso]</td>
+      <td><strong>Fluxo Principal</strong></td>
+      <td>[Preencher com o fluxo principal do caso de uso]</td>
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
