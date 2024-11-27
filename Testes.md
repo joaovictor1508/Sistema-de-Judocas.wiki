@@ -260,3 +260,39 @@
   <li><strong>Saída Esperada:</strong> Relatório gerado com os aniversariantes.</li>
   <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<hr>
+
+<h2>📋 <strong>Resumo dos Testes</strong></h2>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th><strong>Caso de Teste</strong></th>
+      <th><strong>Descrição</strong></th>
+      <th><strong>Status</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TC001</td>
+      <td>Buscar Professor</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>TC002</td>
+      <td>Adicionar Entidade</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>TC003</td>
+      <td>Atualizar Entidade</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>TC004</td>
+      <td>Buscar Entidade</td>
+      <td>✅</td>
+    </tr>
+  </tbody>
+</table>
