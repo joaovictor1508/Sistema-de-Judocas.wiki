@@ -1,1 +1,262 @@
-testes
+<h1>🧪 <strong>Testes de Casos de Uso</strong></h1>
+
+<hr>
+
+<h2>🔍 <strong>Descrição dos Testes</strong></h2>
+<p>Este documento contém os cenários de teste relacionados aos casos de uso do sistema, detalhando os passos necessários, entradas, saídas esperadas e o status de cada teste.</p>
+
+<hr>
+
+<h2>🚦 <strong>Casos de Teste</strong></h2>
+
+<h3><strong>UC001 - Adicionar Aluno</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo de cadastro de um novo aluno.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Cadastrar Aluno”.</li>
+    <li>Inserir os dados do aluno.</li>
+    <li>Confirmar o cadastro.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados válidos do aluno.</li>
+  <li><strong>Saída Esperada:</strong> Mensagem de sucesso.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC002 - Atualizar Aluno</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente.</li>
+  <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Atualizar Aluno”.</li>
+    <li>Informar o número de registro do aluno.</li>
+    <li>Atualizar os dados desejados.</li>
+    <li>Confirmar a atualização.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados atualizados do aluno.</li>
+  <li><strong>Saída Esperada:</strong> Confirmação da atualização.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC003 - Apagar Aluno</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a exclusão de um aluno cadastrado.</li>
+  <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Apagar Aluno”.</li>
+    <li>Confirmar a exclusão.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Número de registro do aluno.</li>
+  <li><strong>Saída Esperada:</strong> Confirmação da exclusão.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC004 - Buscar Aluno</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a busca de alunos cadastrados no sistema.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter alunos cadastrados.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Buscar Aluno”.</li>
+    <li>Inserir os dados de busca.</li>
+    <li>Confirmar a busca.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados parciais ou completos do aluno.</li>
+  <li><strong>Saída Esperada:</strong> Lista de alunos correspondentes.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC005 - Adicionar Professor</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo de cadastro de um novo professor.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Cadastrar Professor”.</li>
+    <li>Inserir os dados do professor.</li>
+    <li>Confirmar o cadastro.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados válidos do professor.</li>
+  <li><strong>Saída Esperada:</strong> Mensagem de sucesso.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC006 - Atualizar Professor</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente.</li>
+  <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Atualizar Professor”.</li>
+    <li>Informar o número de registro do professor.</li>
+    <li>Atualizar os dados desejados.</li>
+    <li>Confirmar a atualização.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados atualizados do professor.</li>
+  <li><strong>Saída Esperada:</strong> Confirmação da atualização.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC007 - Apagar Professor</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a exclusão de um professor cadastrado.</li>
+  <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Apagar Professor”.</li>
+    <li>Confirmar a exclusão.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Número de registro do professor.</li>
+  <li><strong>Saída Esperada:</strong> Confirmação da exclusão.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC008 - Buscar Professor</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a busca de professores cadastrados no sistema.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter professores cadastrados.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Buscar Professor”.</li>
+    <li>Inserir os dados de busca.</li>
+    <li>Confirmar a busca.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados parciais ou completos do professor.</li>
+  <li><strong>Saída Esperada:</strong> Lista de professores correspondentes.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC009 - Adicionar Entidade</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o cadastro de uma nova entidade.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Cadastrar Entidade”.</li>
+    <li>Inserir os dados da entidade.</li>
+    <li>Confirmar o cadastro.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados válidos da entidade.</li>
+  <li><strong>Saída Esperada:</strong> Mensagem de sucesso.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC010 - Atualizar Entidade</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de uma entidade existente.</li>
+  <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrada.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Atualizar Entidade”.</li>
+    <li>Informar o número de registro da entidade.</li>
+    <li>Atualizar os dados desejados.</li>
+    <li>Confirmar a atualização.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados atualizados da entidade.</li>
+  <li><strong>Saída Esperada:</strong> Confirmação da atualização.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC011 - Apagar Entidade</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a exclusão de uma entidade cadastrada.</li>
+  <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrada.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Apagar Entidade”.</li>
+    <li>Confirmar a exclusão.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Número de registro da entidade.</li>
+  <li><strong>Saída Esperada:</strong> Confirmação da exclusão.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC012 - Buscar Entidade</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a busca de entidades cadastradas no sistema.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter entidades cadastradas.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Buscar Entidade”.</li>
+    <li>Inserir os dados de busca.</li>
+    <li>Confirmar a busca.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Dados parciais ou completos da entidade.</li>
+  <li><strong>Saída Esperada:</strong> Lista de entidades correspondentes.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC013 - Emitir Relatórios</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a funcionalidade de emissão de relatórios.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter acesso a dados suficientes.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Emitir Relatórios”.</li>
+    <li>Escolher o tipo de relatório.</li>
+    <li>Confirmar a geração do relatório.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Tipo de relatório e filtros.</li>
+  <li><strong>Saída Esperada:</strong> Relatório gerado com sucesso.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC014 - Emitir Carteira de Filiado</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a emissão da carteira de filiação.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter o filiado cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Emitir Carteira de Filiado”.</li>
+    <li>Informar o número de filiação.</li>
+    <li>Confirmar a emissão.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Número de filiação.</li>
+  <li><strong>Saída Esperada:</strong> Carteira emitida com sucesso.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
+
+<hr>
+
+<h3><strong>UC015 - Relatório de Aniversariantes do Mês</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a geração de relatório com os aniversariantes do mês.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter informações de data de nascimento.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Relatório de Aniversariantes”.</li>
+    <li>Confirmar o mês desejado.</li>
+  </ol>
+  <li><strong>Entrada:</strong> Mês desejado.</li>
+  <li><strong>Saída Esperada:</strong> Relatório gerado com os aniversariantes.</li>
+  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
+</ul>
