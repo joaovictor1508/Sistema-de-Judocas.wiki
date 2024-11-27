@@ -880,7 +880,7 @@
   <tbody>
     <tr>
       <td><strong>Descrição</strong></td>
-      <td>[Preencher com a descrição do caso de uso]</td>
+      <td>O sistema gera um relatório com aniversariantes do mês entre alunos e professores.</td>
     </tr>
     <tr>
       <td><strong>Ator(es)</strong></td>
@@ -888,31 +888,35 @@
     </tr>
     <tr>
       <td><strong>Prioridade</strong></td>
-      <td>[Preencher com a prioridade]</td>
+      <td>Baixa</td>
     </tr>
     <tr>
       <td><strong>Risco</strong></td>
-      <td>[Preencher com o nível de risco]</td>
+      <td>Baixo</td>
     </tr>
     <tr>
       <td><strong>Pre-condições / Suposições</strong></td>
-      <td>[Preencher com as pre-condições e suposições]</td>
+      <td>1. Ter alunos e/ou professores cadastrados com suas datas de nascimento informadas.</td>
     </tr>
     <tr>
       <td><strong>Trigger</strong></td>
-      <td>[Preencher com o gatilho que dispara o caso de uso]</td>
+      <td>Necessidade de saber os aniversariantes do mês entre alunos e/ou professores.</td>
     </tr>
     <tr>
       <td><strong>Fluxo Principal</strong></td>
-      <td>[Preencher com o fluxo principal do caso de uso]</td>
+      <td>
+1. O secretário seleciona a opção de "Relatório de Aniversariantes".<br/>
+2. O secretário confirma que deseja gerar o relatório de aniversariantes.<br/>
+3. O sistema gera um relatório com registros de alunos e/ou professores que fazem aniversário no mês atual.
+</td>
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
-      <td>[Preencher com o fluxo alternativo, se houver]</td>
+      <td></td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
-      <td>[Preencher com as pós-condições]</td>
+      <td>Relatório de aniversariantes gerado.</td>
     </tr>
   </tbody>
 </table>
