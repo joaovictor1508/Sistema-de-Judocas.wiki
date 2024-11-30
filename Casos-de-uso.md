@@ -180,11 +180,17 @@
 <tr>
    <td>Cenário 2</td>
    <td>Fluxo Principal</td>
-   <td>Fluxo Alternativo 2</td>
+   <td>Fluxo Principal 1</td>
    <td></td>
 </tr>
 <tr>
    <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 4</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 3</td>
    <td></td>
