@@ -70,6 +70,29 @@
   </tbody>
 </table>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
   <thead>
     <tr>
@@ -139,6 +162,45 @@
       <td>O Sistema confirma a atualização dos dados do Aluno.</td>
     </tr>
   </tbody>
+</table>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 3</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 4</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+<tr>
+   <td>Cenário 5</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+   <td>Fluxo Alternativo 3</td>
+</tr>
 </table>
 
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
