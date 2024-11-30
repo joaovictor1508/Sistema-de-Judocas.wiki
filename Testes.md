@@ -17,7 +17,6 @@
   <ol>
     <li>O Secretário seleciona a opção “Novo Aluno” do sistema;</li>
     <li>O Sistema exibe a tela de cadastro de alunos;</li>
-    <li>O Aluno ou Professor fornece os dados do aluno a ser cadastrado;</li>
     <li>O Secretário insere os dados do Aluno no sistema;</li>
     <li>O Secretário seleciona a opção “Cadastrar”;</li>
     <li>O Sistema exibe que o novo aluno foi cadastrado com sucesso;</li>
@@ -35,6 +34,60 @@
 
 <hr>
 
+<h3><strong>UC001 - Adicionar Aluno - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de cadastro de um novo aluno.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>O Secretário seleciona a opção “Novo Aluno” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de alunos;</li>
+    <li>O Secretário insere dados inválidos do Aluno no sistema;</li>
+    <li>O Secretário seleciona a opção “Cadastrar”;</li>
+    <li>O Sistema exibe que existem dados inválidos no formulário de cadastro do novo aluno;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados válidos do aluno</p>
+
+![image](https://github.com/user-attachments/assets/93d7de6b-aaa8-43ae-95fc-99641a4824ee)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados inválidos informados</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/76ce2b58-7a1a-4a51-b5e4-22d22820fb7a)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC001 - Adicionar Aluno - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de campos obrigatórios no cadastro do aluno não preenchidos.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>O Secretário seleciona a opção “Novo Aluno” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de alunos;</li>
+    <li>Não inserir dados obrigatórios no formulário como nome, CPF e/ou RG.</li>
+    <li>O Secretário seleciona a opção “Cadastrar”;</li>
+    <li>O Sistema exibe que existem os campos obrigatórios não foram informados e marca-os;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados obrigatórios não preenchidos do aluno</p>
+
+![image](https://github.com/user-attachments/assets/9a05f3e6-be3c-43f7-ad34-71cb5f9123e2)
+
+<p><strong>Saída Esperada:</strong> Mensagem de campos obrigatórios não preenchidos.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/4807bb66-6dfa-4256-a40f-96e8ffec033b)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
 <h3><strong>UC002 - Atualizar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente.</li>
@@ -43,9 +96,9 @@
   <ol>
     <li>O Secretário seleciona a opção “Editar Aluno” no sistema;</li>
     <li>O Sistema exibe a tela de atualização de alunos;</li>
-    <li>O Secretário fornece ao sistema o número de registro do aluno a ser atualizado ou seleciona o registro do aluno;</li>
+    <li>Inserir no sistema o nome do aluno a ser atualizado ou seleciona o registro do aluno;</li>
     <li>O Sistema exibe os dados do Aluno a ser atualizado;</li>
-    <li>O Secretário fornece os novos dados do Aluno;</li>
+    <li>Inserir no sistema os novos dados do Aluno;</li>
     <li>O Secretário seleciona a opção “Atualizar”;</li>
     <li>O Sistema confirma a atualização dos dados do Aluno;</li>
   </ol>
@@ -59,6 +112,64 @@
 <img src="https://github.com/user-attachments/assets/3caa5787-8291-403c-98bd-18f5c5180a28" alt="Atualização de aluno">
 
 <p><strong>Status:</strong> ✅ (Aprovado)</p>
+
+<hr>
+
+<h3><strong>UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente com busca pelo número de registro do aluno.</li>
+  <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>O Secretário seleciona a opção “Editar Aluno” no sistema;</li>
+    <li>O Sistema exibe a tela de atualização de alunos;</li>
+    <li>Inserir no sistema o número de registro do aluno a ser atualizado ou seleciona o registro do aluno;</li>
+    <li>O Sistema exibe os dados do Aluno a ser atualizado;</li>
+    <li>Inserir dados inválidos do Aluno;</li>
+    <li>O Secretário seleciona a opção “Atualizar”;</li>
+    <li>O Sistema informa que o registro do aluno foi atualizado com sucessoo;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados válidos para atualização</p>
+
+![image](https://github.com/user-attachments/assets/c1f5d272-b4d9-4213-8afc-649b6399df40)
+
+<p><strong>Saída Esperada:</strong> Mensagem de atualização realizada com sucesso.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/319b821b-691f-4501-a107-0a55047c643f)
+
+<p><strong>Status:</strong> ✅ (Aprovado)</p>
+
+<hr>
+
+<h3><strong>UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente com dados inválidos.</li>
+  <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>O Secretário seleciona a opção “Editar Aluno” no sistema;</li>
+    <li>O Sistema exibe a tela de atualização de alunos;</li>
+    <li>Inserir no sistema o número de registro do aluno a ser atualizado ou seleciona o registro do aluno;</li>
+    <li>O Sistema exibe os dados do Aluno a ser atualizado;</li>
+    <li>Inserir dados inválidos do Aluno;</li>
+    <li>O Secretário seleciona a opção “Atualizar”;</li>
+    <li>O Sistema informa que existem dados inválidos para realizar a atualização do registro do Aluno;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados inválidos para atualização</p>
+
+![image](https://github.com/user-attachments/assets/d247c47a-81e6-4791-a1e1-b87f951763b3)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados inválidos para realizar a atualização</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/da906c31-59c3-404a-8738-964da50decd7)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
