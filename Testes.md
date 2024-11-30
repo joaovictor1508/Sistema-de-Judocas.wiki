@@ -36,7 +36,7 @@
 
 <h3><strong>UC001 - Adicionar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
-  <li><strong>Descrição:</strong> Testa o fluxo alternativo de cadastro de um novo aluno.</li>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de cadastro de um novo aluno inserindo dados inválidos.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
@@ -173,6 +173,33 @@
 
 <hr>
 
+<h3><strong>UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de atualizar aluno inserindo dados inválidos.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>O Secretário seleciona a opção “Editar Aluno” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de alunos;</li>
+    <li>O Secretário retira dados obrigatórios do cadastro do aluno.</li>
+    <li>O Secretário seleciona a opção “Atualizar”;</li>
+    <li>O Sistema exibe que dados obrigatórios não constam no cadastro;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Retirar dados obrigatórios do cadastro como nome, CPF e/ou RG do aluno</p>
+
+![image](https://github.com/user-attachments/assets/b9cc48a0-0e44-4d35-b031-e815c678b1cb)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados obrigatórios não informado.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/6b794df4-6e02-4b24-946d-e96676c79053)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
 <h3><strong>UC003 - Apagar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de um aluno cadastrado.</li>
@@ -194,6 +221,30 @@
 <p><strong>Saída Esperada:</strong> Mensagem de sucesso ao excluir o aluno.</p>
 <p><strong>Saída Obtida:</strong></p>
 <p><strong>Não existe a opção apagar um aluno!</strong></p>
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC003 - Apagar Aluno - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a opção de cancelar exclusão de um aluno cadastrado.</li>
+  <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+<li>Selecionar a opção de "Excluir Aluno" no sistema.</li>
+<li>Buscar o aluno desejado na tela apresentada pelo sistema</li>
+<li>Selecionar para apagar o registro do aluno</li>
+<li>Realizar o cancelamento da exclusão</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong></p>
+
+![image](https://github.com/user-attachments/assets/38ce6d89-2510-4e17-9f51-22b1fd878d1e)
+
+<p><strong>Saída Esperada:</strong> Retornar a ação antes da exclusão do registro do aluno.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Não existe a opção apagar um aluno para ter a possibilidade de cancelar a ação!</strong></p>
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
@@ -223,22 +274,26 @@
 
 <h3><strong>UC004 - Buscar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
-  <li><strong>Descrição:</strong> Testa a busca de alunos cadastrados no sistema.</li>
+  <li><strong>Descrição:</strong> Testa a mensagem do sistema quando não encontra registros pelo filtro.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter alunos cadastrados.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
     <li>Selecionar a opção “Buscar Aluno”.</li>
-    <li>Inserir nome do aluno para realizar a busca.</li>
+    <li>Inserir nome do aluno ou o número de registro que não tenha cadastrado para realizar a busca.</li>
     <li>Confirmar a busca.</li>
   </ol>
 </ul>
 
-<p><strong>Entrada:</strong> Dados válidos do aluno</p>
-<img src="https://github.com/user-attachments/assets/3d9ec848-6513-41e1-886f-571ba57e15da" alt="Busca por nome do aluno">
+<p><strong>Entrada:</strong> Dados não existente de alunos cadastrado.</p>
 
-<p><strong>Saída Esperada:</strong> Filtragem do aluno referente ao nome do registro digitado.</p>
+![image](https://github.com/user-attachments/assets/b08bdbee-be90-48d3-937f-a15154912d5d)
+
+<p><strong>Saída Esperada:</strong> Mensagem de nenhum aluno encontrado.</p>
+
 <p><strong>Saída Obtida:</strong></p>
-<img src="https://github.com/user-attachments/assets/de2b8536-33d4-4887-9bd0-ddcb095b8c47" alt="Resultado da busca">
+<p>Nenhuma mensagem foi mostrada em tela, apenas não apareceu registro.</p>
+
+![image](https://github.com/user-attachments/assets/78759cf5-fa02-43eb-be61-924e6f3d48ae)
 
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
