@@ -77,7 +77,7 @@
 </ul>
 
 <p><strong>Entrada:</strong></p>
-<img src="https://github.com/user-attachments/assets/8abf37a9-07b8-460e-bac3-5e5b4d6e8b81" alt="Opções de relatórios.">
+![image](https://github.com/user-attachments/assets/38ce6d89-2510-4e17-9f51-22b1fd878d1e)
 
 <p><strong>Saída Esperada:</strong> Mensagem de sucesso ao excluir o aluno.</p>
 <p><strong>Saída Obtida:</strong></p>
@@ -197,7 +197,7 @@
 </ul>
 
 <p><strong>Entrada:</strong></p>
-<img src="https://github.com/user-attachments/assets/8abf37a9-07b8-460e-bac3-5e5b4d6e8b81" alt="Opções de relatórios.">
+![image](https://github.com/user-attachments/assets/23a5eead-0511-4818-9fba-2f00d0c39f1a)
 
 <p><strong>Saída Esperada:</strong> Mensagem de sucesso ao excluir o professor.</p>
 <p><strong>Saída Obtida:</strong></p>
