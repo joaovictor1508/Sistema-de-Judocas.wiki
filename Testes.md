@@ -68,15 +68,21 @@
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Apagar Aluno”.</li>
-    <li>Confirmar a exclusão.</li>
+<li>Selecionar a opção de "Excluir Aluno" no sistema.</li>
+<li>Buscar o aluno desejado na tela apresentada pelo sistema</li>
+<li>Selecionar para apagar o registro do aluno</li>
+<li>Realizar a confirmação da exclusão</li>
+<li>Verificar a mensagem de sucesso</li>
   </ol>
 </ul>
 
-<p><strong>Entrada:</strong> Dados válidos do aluno</p>
-<p><strong>Saída Esperada:</strong> Mensagem de sucesso</p>
+<p><strong>Entrada:</strong></p>
+<img src="https://github.com/user-attachments/assets/8abf37a9-07b8-460e-bac3-5e5b4d6e8b81" alt="Opções de relatórios.">
+
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso ao excluir o aluno.</p>
 <p><strong>Saída Obtida:</strong></p>
-<p><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</p>
+<p><strong>Não existe a opção apagar um aluno!</strong></p>
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
@@ -182,13 +188,21 @@
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Apagar Professor”.</li>
-    <li>Confirmar a exclusão.</li>
+<li>Selecionar a opção de "Excluir Professor" no sistema.</li>
+<li>Buscar o professor desejado na tela apresentada pelo sistema</li>
+<li>Selecionar para apagar o registro do professor</li>
+<li>Realizar a confirmação da exclusão</li>
+<li>Verificar a mensagem de sucesso</li>
   </ol>
-  <li><strong>Entrada:</strong> Número de registro do professor.</li>
-  <li><strong>Saída Esperada:</strong> Confirmação da exclusão.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong></p>
+<img src="https://github.com/user-attachments/assets/8abf37a9-07b8-460e-bac3-5e5b4d6e8b81" alt="Opções de relatórios.">
+
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso ao excluir o professor.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Não existe a opção apagar um professor!</strong></p>
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
