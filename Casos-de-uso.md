@@ -65,7 +65,7 @@
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
-      <td>O Sistema emite carteira de filiado</td>
+      <td>O Sistema cadastra o novo aluno.</td>
     </tr>
   </tbody>
 </table>
@@ -120,7 +120,7 @@
       <td><strong>Fluxo Alternativo</strong></td>
       <td>
         3.a. O Secretário não sabe o número de registro do Aluno<br>
-        3.a.1 O Secretário seleciona a opção “Procurar Aluno”<br>
+        3.a.1 O Secretário seleciona a opção “Buscar Aluno”<br>
         3.a.2 O Sistema mostra a tela de busca de alunos;<br>
         3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;<br>
         3.a.4 O Secretário seleciona a opção “Buscar”;<br>
@@ -177,7 +177,7 @@
     </tr>l
     <tr>
       <td><strong>Fluxo Principal</strong></td>      <td>
-1. O secretário clica na opção de "Excluir Aluno" no sistema.<br/>
+1. O secretário clica na opção de "Apagar Aluno" no sistema.<br/>
 2. O sistema mostra uma tela para que o secretário possa selecionar o aluno que seja apagar do sistema.<br/>
 3. O secretário seleciona o aluno que deseja apagar.<br/>
 4. O sistema exibe uma tela de confirmação de ação.<br/>
@@ -315,13 +315,10 @@
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
       <td>
-        2.4.a O Sistema não encontra nenhum Professor<br>
-        &nbsp;&nbsp;&nbsp;2.4.a.1 O Sistema informa que não encontrou nenhum resultado para aquela busca;<br>
-        &nbsp;&nbsp;&nbsp;2.4.a.2 Retorna para o passo 4.2<br>
-        3.a Dados inválidos foram fornecidos<br>
+        5.a Dados inválidos foram fornecidos<br>
         &nbsp;&nbsp;&nbsp;3.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>
         &nbsp;&nbsp;&nbsp;3.a.2 Retorna para o passo 3.<br>
-        6.b Dados obrigatórios não foram fornecidos<br>
+        5.b Dados obrigatórios não foram fornecidos<br>
         &nbsp;&nbsp;&nbsp;3.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>
         &nbsp;&nbsp;&nbsp;3.b.2 Retorna para o passo 3.
       </td>
@@ -382,7 +379,7 @@
       <td><strong>Fluxo Alternativo</strong></td>
       <td>
         3.a O Secretário não sabe o número de registro do Professor<br>
-        &nbsp;&nbsp;&nbsp;3.a.1 O Secretário seleciona a opção “Procurar Professor”;<br>
+        &nbsp;&nbsp;&nbsp;3.a.1 O Secretário seleciona a opção “Buscar Professor”;<br>
         &nbsp;&nbsp;&nbsp;3.a.2 O Sistema mostra a tela de busca de professores;<br>
         &nbsp;&nbsp;&nbsp;3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;<br>
         &nbsp;&nbsp;&nbsp;3.a.4 O Secretário seleciona a opção “Buscar”;<br>
@@ -499,7 +496,7 @@
     </tr>
     <tr>
       <td><strong>Fluxo Principal</strong></td>      <td>
-        1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;<br>
+        1. O Secretário seleciona a opção “Buscar Professor” no sistema;<br>
         2. O Sistema exibe a tela de busca de professores;<br>
         3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;<br>
         4. O Secretário seleciona a opção “Buscar”;<br>
@@ -554,7 +551,7 @@
     </tr>
     <tr>
       <td><strong>Fluxo Principal</strong></td>      <td>
-1. O secretário seleciona a opção de "Cadastrar Entidade".<br/>
+1. O secretário seleciona a opção de "Nova Entidade".<br/>
 2. O sistema exibe uma tela de cadastro para preenchimento dos dados da nova entidade.<br/>
 3. O secretário preenche o formulário de cadastro com os dados da entidade.<br/>
 4. O secretário seleciona a opção para salvar o novo cadastro.<br/>
@@ -616,9 +613,9 @@
     </tr>
     <tr>
       <td><strong>Fluxo Principal</strong></td>      <td>
-        1. O Secretário seleciona a opção “Atualizar Entidade” no sistema;<br>
+        1. O Secretário seleciona a opção “Editar Entidade” no sistema;<br>
         2. O Sistema exibe a tela de atualização de entidades;<br>
-        3. O Secretário fornece ao sistema o número de registro da Entidade a ser atualizada;<br>
+        3. O Secretário fornece ao sistema o nome da Entidade a ser atualizada;<br>
         4. O Sistema exibe os dados da Entidade a ser atualizada;<br>
         5. O Secretário fornece os novos dados da Entidade;<br>
         6. O Secretário seleciona a opção “Atualizar Dados”;<br>
