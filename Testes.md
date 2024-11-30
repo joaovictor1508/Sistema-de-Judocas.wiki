@@ -324,6 +324,60 @@
 
 <hr>
 
+<h3><strong>UC005 - Adicionar Professor - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de cadastro de um novo professor inserindo dados inválidos.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Novo Professor” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de professores;</li>
+    <li>Inserir dados inválidos do Professor no sistema;</li>
+    <li>Selecionar a opção “Cadastrar”;</li>
+    <li>O Sistema exibe que existem dados inválidos no formulário de cadastro do novo professor;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados inválidos do professor</p>
+
+![image](https://github.com/user-attachments/assets/9b0909ab-6a88-4794-8272-26923d8f9653)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados inválidos informados</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/c3eb6808-5189-4685-8dde-6234faa5382c)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC005 - Adicionar Professor - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de campos obrigatórios no cadastro do professor não preenchidos.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Novo Professor” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de alunos;</li>
+    <li>Não inserir dados obrigatórios no formulário como nome, CPF e/ou RG.</li>
+    <li>Selecionar a opção “Cadastrar”;</li>
+    <li>O Sistema exibe que existem os campos obrigatórios não foram informados e marca-os;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados obrigatórios não preenchidos do professor</p>
+
+![image](https://github.com/user-attachments/assets/4a8d5e2f-d9f5-48b3-94ed-41eec88bc278)
+
+<p><strong>Saída Esperada:</strong> Mensagem de campos obrigatórios não preenchidos.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/5d3f3580-02aa-4a2f-a709-ea8596ea85c7)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
 <h3><strong>UC006 - Atualizar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente.</li>
