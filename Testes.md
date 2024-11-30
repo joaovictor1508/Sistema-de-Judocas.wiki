@@ -799,6 +799,30 @@
 
 <hr>
 
+<h3><strong>UC011 - Apagar Entidade- Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a opção de cancelar exclusão de uma entidade cadastrado.</li>
+  <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+<li>Selecionar a opção de "Excluir Entidade" no sistema.</li>
+<li>Buscar a entidade desejado na tela apresentada pelo sistema</li>
+<li>Selecionar para apagar o registro da entidade</li>
+<li>Realizar o cancelamento da exclusão</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong></p>
+
+![image](https://github.com/user-attachments/assets/38ce6d89-2510-4e17-9f51-22b1fd878d1e)
+
+<p><strong>Saída Esperada:</strong> Retornar a ação antes da exclusão do registro da entidade.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Não existe a opção apagar uma entidade para ter a possibilidade de cancelar a ação!</strong></p>
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
 <h3><strong>UC012 - Buscar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de entidades cadastradas no sistema.</li>
@@ -820,6 +844,33 @@
 ![image](https://github.com/user-attachments/assets/395815fa-7015-4d88-8837-af2f925f341a)
 
 <p><strong>Status:</strong>❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC012 - Buscar Entidade - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a mensagem do sistema quando não encontra registros pelo filtro.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter entidades cadastrados.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Buscar Entidade”.</li>
+    <li>Inserir algum nome de entidade que não exista.</li>
+    <li>Confirmar a busca.</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados não existente de entidades cadastradas.</p>
+
+![image](https://github.com/user-attachments/assets/7dc0d4c9-34f2-4819-9226-906e987805b4)
+
+<p><strong>Saída Esperada:</strong> Mensagem de nenhuma entidade encontrada.</p>
+
+<p><strong>Saída Obtida:</strong></p>
+<p>Nenhuma mensagem foi mostrada em tela, apenas não apareceu registro.</p>
+
+![image](https://github.com/user-attachments/assets/4ae14766-e663-4fc3-8c58-b891acb63bf1)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
