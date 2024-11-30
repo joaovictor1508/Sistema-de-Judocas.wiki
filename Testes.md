@@ -259,15 +259,24 @@
   <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrada.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Atualizar Entidade”.</li>
-    <li>Informar o número de registro da entidade.</li>
+    <li>Selecionar a opção “Editar Entidade”.</li>
+    <li>Informar o nome da entidade.</li>
     <li>Atualizar os dados desejados.</li>
     <li>Confirmar a atualização.</li>
   </ol>
-  <li><strong>Entrada:</strong> Dados atualizados da entidade.</li>
-  <li><strong>Saída Esperada:</strong> Confirmação da atualização.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong></p>
+
+![image](https://github.com/user-attachments/assets/e513258e-6491-410c-ac29-4e37d751c2ee)
+
+<p><strong>Saída Esperada:</strong> Confirmação da atualização.</p>
+<p><strong>Saída Obtida:</strong> Ao tentar realizar a busca pelo nome para atualização, não aparece a entidade correspondente!.</p>
+
+![image](https://github.com/user-attachments/assets/ff88224d-ac60-48dd-9fdc-b8f0d39eec40)
+
+<p><strong>Status:</strong>❌ (Reprovado)</p>
+
 
 <hr>
 
