@@ -7,9 +7,229 @@
 
 <hr>
 
-<h2>🚦 <strong>Casos de Teste</strong></h2>
+<h2>📋 <strong>Resumo dos Testes</strong></h2>
 
-<h3><strong>UC001 - Adicionar Aluno - Fluxo Principal</strong></h3>
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th><strong>Status</strong></th>
+      <th><strong>Quantidade</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>✅</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>❌</td>
+      <td>29</td>
+    </tr>
+    <tr>
+      <td><strong>Total</strong></td>
+      <td><strong>36</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th><strong>Caso de Teste</strong></th>
+      <th><strong>Descrição</strong></th>
+      <th><strong>Status</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>T1UC001</td>
+      <td>Adicionar Aluno - Fluxo Principal</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>T2UC001</td>
+      <td>Adicionar Aluno - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T3UC001</td>
+      <td>Adicionar Aluno - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T4UC002</td>
+      <td>Atualizar Aluno - Fluxo Principal</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>T5UC002</td>
+      <td>Atualizar Aluno - Fluxo Alternativo</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>T6UC002</td>
+      <td>Atualizar Aluno - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T7UC002</td>
+      <td>Atualizar Aluno - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T8UC003</td>
+      <td>Apagar Aluno - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T9UC003</td>
+      <td>Apagar Aluno - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T10UC004</td>
+      <td>Buscar Aluno - Fluxo Principal</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>T11UC004</td>
+      <td>Buscar Aluno - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T12UC005</td>
+      <td>Adicionar Professor - Fluxo Principal</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>T13UC005</td>
+      <td>Adicionar Professor - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T14UC005</td>
+      <td>Adicionar Professor - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T15UC006</td>
+      <td>Atualizar Professor - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T16UC006</td>
+      <td>Atualizar Professor - Fluxo Alternativo</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>T17UC006</td>
+      <td>Atualizar Professor - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T18UC006</td>
+      <td>Atualizar Professor - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T19UC007</td>
+      <td>Apagar Professor - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T20UC007</td>
+      <td>Apagar Professor - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T21UC008</td>
+      <td>Buscar Professor - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T22UC008</td>
+      <td>Buscar Professor - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T23UC009</td>
+      <td>Adicionar Entidade - Fluxo Principal</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td>T24UC009</td>
+      <td>Adicionar Entidade - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T25UC009</td>
+      <td>Adicionar Entidade - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T26UC010</td>
+      <td>Atualizar Entidade - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T27UC010</td>
+      <td>Atualizar Entidade - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T28UC010</td>
+      <td>Atualizar Entidade - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T29UC010</td>
+      <td>Atualizar Entidade - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T30UC011</td>
+      <td>Apagar Entidade - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T31UC011</td>
+      <td>Apagar Entidade - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T32UC012</td>
+      <td>Buscar Entidade - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T33UC012</td>
+      <td>Buscar Entidade - Fluxo Alternativo</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T34UC013</td>
+      <td>Emitir Relatórios - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T35UC014</td>
+      <td>Emitir Carteira de Filiado - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>T36UC015</td>
+      <td>Relatório de Aniversariantes do Mês - Fluxo Principal</td>
+      <td>❌</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<hr>
+
+<h2>🚦 <strong>Casos de Teste</strong></h2>
+<h3><strong>T1UC001 - Adicionar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo de cadastro de um novo aluno.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -34,7 +254,7 @@
 
 <hr>
 
-<h3><strong>UC001 - Adicionar Aluno - Fluxo Alternativo</strong></h3>
+<h3><strong>T2UC001 - Adicionar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de cadastro de um novo aluno inserindo dados inválidos.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -61,7 +281,7 @@
 
 <hr>
 
-<h3><strong>UC001 - Adicionar Aluno - Fluxo Alternativo</strong></h3>
+<h3><strong>T3UC001 - Adicionar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de campos obrigatórios no cadastro do aluno não preenchidos.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -88,7 +308,7 @@
 
 <hr>
 
-<h3><strong>UC002 - Atualizar Aluno - Fluxo Principal</strong></h3>
+<h3><strong>T4UC002 - Atualizar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente.</li>
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
@@ -115,7 +335,7 @@
 
 <hr>
 
-<h3><strong>UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
+<h3><strong>T5UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente com busca pelo número de registro do aluno.</li>
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
@@ -144,7 +364,7 @@
 
 <hr>
 
-<h3><strong>UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
+<h3><strong>T6UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente com dados inválidos.</li>
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
@@ -173,7 +393,7 @@
 
 <hr>
 
-<h3><strong>UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
+<h3><strong>T7UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de atualizar retirando dados obrigatórios do cadastro do aluno.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -200,7 +420,7 @@
 
 <hr>
 
-<h3><strong>UC003 - Apagar Aluno - Fluxo Principal</strong></h3>
+<h3><strong>T8UC003 - Apagar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de um aluno cadastrado.</li>
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
@@ -225,7 +445,7 @@
 
 <hr>
 
-<h3><strong>UC003 - Apagar Aluno - Fluxo Alternativo</strong></h3>
+<h3><strong>T9UC003 - Apagar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a opção de cancelar exclusão de um aluno cadastrado.</li>
   <li><strong>Pré-condições:</strong> O aluno deve estar previamente cadastrado.</li>
@@ -249,7 +469,7 @@
 
 <hr>
 
-<h3><strong>UC004 - Buscar Aluno - Fluxo Principal</strong></h3>
+<h3><strong>T10UC004 - Buscar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de alunos cadastrados no sistema.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter alunos cadastrados.</li>
@@ -272,7 +492,7 @@
 
 <hr>
 
-<h3><strong>UC004 - Buscar Aluno - Fluxo Alternativo</strong></h3>
+<h3><strong>T11UC004 - Buscar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a mensagem do sistema quando não encontra registros pelo filtro.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter alunos cadastrados.</li>
@@ -300,7 +520,7 @@
 <hr>
 
 
-<h3><strong>UC005 - Adicionar Professor - Fluxo Principal</strong></h3>
+<h3><strong>T12UC005 - Adicionar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo de cadastro de um novo professor.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -324,7 +544,7 @@
 
 <hr>
 
-<h3><strong>UC005 - Adicionar Professor - Fluxo Alternativo</strong></h3>
+<h3><strong>T13UC005 - Adicionar Professor - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de cadastro de um novo professor inserindo dados inválidos.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -351,7 +571,7 @@
 
 <hr>
 
-<h3><strong>UC005 - Adicionar Professor - Fluxo Alternativo</strong></h3>
+<h3><strong>T14UC005 - Adicionar Professor - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de campos obrigatórios no cadastro do professor não preenchidos.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -378,7 +598,7 @@
 
 <hr>
 
-<h3><strong>UC006 - Atualizar Professor - Fluxo Principal</strong></h3>
+<h3><strong>T15UC006 - Atualizar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente.</li>
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
@@ -403,7 +623,7 @@
 
 <hr>
 
-<h3><strong>UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
+<h3><strong>T16UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente com busca pelo número de registro do professor.</li>
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
@@ -432,7 +652,7 @@
 
 <hr>
 
-<h3><strong>UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
+<h3><strong>T17UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente com dados inválidos.</li>
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
@@ -461,7 +681,7 @@
 
 <hr>
 
-<h3><strong>UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
+<h3><strong>T18UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de atualizar professor retirando dados obrigatórios.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -488,7 +708,7 @@
 
 <hr>
 
-<h3><strong>UC007 - Apagar Professor - Fluxo Principal</strong></h3>
+<h3><strong>T19UC007 - Apagar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de um professor cadastrado.</li>
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
@@ -513,7 +733,7 @@
 
 <hr>
 
-<h3><strong>UC007 - Apagar Professor - Fluxo Alternativo</strong></h3>
+<h3><strong>T20UC007 - Apagar Professor - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a opção de cancelar exclusão de um professor cadastrado.</li>
   <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
@@ -537,7 +757,7 @@
 
 <hr>
 
-<h3><strong>UC008 - Buscar Professor - Fluxo Principal</strong></h3>
+<h3><strong>T21UC008 - Buscar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de professores cadastrados no sistema.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter professores cadastrados.</li>
@@ -558,7 +778,7 @@
 
 <hr>
 
-<h3><strong>UC008 - Buscar Professor - Fluxo Alternativo</strong></h3>
+<h3><strong>T22UC008 - Buscar Professor - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a mensagem do sistema quando não encontra registros pelo filtro.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter professores cadastrados.</li>
@@ -585,7 +805,7 @@
 
 <hr>
 
-<h3><strong>UC009 - Adicionar Entidade - Fluxo Principal</strong></h3>
+<h3><strong>T23UC009 - Adicionar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o cadastro de uma nova entidade.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -609,7 +829,7 @@
 
 <hr>
 
-<h3><strong>UC009 - Adicionar Entidade - Fluxo Alternativo</strong></h3>
+<h3><strong>T24UC009 - Adicionar Entidade - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de cadastro de uma nova entidade inserindo dados inválidos.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -636,7 +856,7 @@
 
 <hr>
 
-<h3><strong>UC009 - Adicionar Entidade - Fluxo Alternativo</strong></h3>
+<h3><strong>T25UC009 - Adicionar Entidade - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de campos obrigatórios no cadastro de entidades não preenchidos.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -663,7 +883,7 @@
 
 <hr>
 
-<h3><strong>UC010 - Atualizar Entidade - Fluxo Principal</strong></h3>
+<h3><strong>T26UC010 - Atualizar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de uma entidade existente.</li>
   <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrada.</li>
@@ -689,7 +909,7 @@
 
 <hr>
 
-<h3><strong>UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
+<h3><strong>T27UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de uma entidade existente com busca pelo número de registro da entidade.</li>
   <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrado.</li>
@@ -718,7 +938,7 @@
 
 <hr>
 
-<h3><strong>UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
+<h3><strong>T28UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de uma entidade existente com dados inválidos.</li>
   <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrado.</li>
@@ -747,7 +967,7 @@
 
 <hr>
 
-<h3><strong>UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
+<h3><strong>T29UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa o fluxo alternativo de atualizar retirando dados obrigatórios do cadastro da entidade.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
@@ -774,7 +994,7 @@
 
 <hr>
 
-<h3><strong>UC011 - Apagar Entidade - Fluxo Principal</strong></h3>
+<h3><strong>T30UC011 - Apagar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de uma entidade cadastrado.</li>
   <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrado.</li>
@@ -799,7 +1019,7 @@
 
 <hr>
 
-<h3><strong>UC011 - Apagar Entidade- Fluxo Alternativo</strong></h3>
+<h3><strong>T31UC011 - Apagar Entidade- Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a opção de cancelar exclusão de uma entidade cadastrado.</li>
   <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrado.</li>
@@ -823,7 +1043,7 @@
 
 <hr>
 
-<h3><strong>UC012 - Buscar Entidade - Fluxo Principal</strong></h3>
+<h3><strong>T32UC012 - Buscar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de entidades cadastradas no sistema.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter entidades cadastradas.</li>
@@ -847,7 +1067,7 @@
 
 <hr>
 
-<h3><strong>UC012 - Buscar Entidade - Fluxo Alternativo</strong></h3>
+<h3><strong>T33UC012 - Buscar Entidade - Fluxo Alternativo</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a mensagem do sistema quando não encontra registros pelo filtro.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter entidades cadastrados.</li>
@@ -874,7 +1094,7 @@
 
 <hr>
 
-<h3><strong>UC013 - Emitir Relatórios - Fluxo Principal</strong></h3>
+<h3><strong>T34UC013 - Emitir Relatórios - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a funcionalidade de emissão de relatórios.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter acesso a dados suficientes.</li>
@@ -897,7 +1117,7 @@
 
 <hr>
 
-<h3><strong>UC014 - Emitir Carteira de Filiado - Fluxo Principal</strong></h3>
+<h3><strong>T35UC014 - Emitir Carteira de Filiado - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a emissão da carteira de filiação.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter o filiado cadastrado.</li>
@@ -920,7 +1140,7 @@
 
 <hr>
 
-<h3><strong>UC015 - Relatório de Aniversariantes do Mês - Fluxo Principal</strong></h3>
+<h3><strong>T36UC015 - Relatório de Aniversariantes do Mês - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a geração de relatório com os aniversariantes do mês.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter informações de data de nascimento.</li>
@@ -941,37 +1161,3 @@
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
-
-<h2>📋 <strong>Resumo dos Testes</strong></h2>
-
-<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
-  <thead>
-    <tr style="background-color: #f2f2f2;">
-      <th><strong>Caso de Teste</strong></th>
-      <th><strong>Descrição</strong></th>
-      <th><strong>Status</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>TC001</td>
-      <td>Buscar Professor</td>
-      <td>✅</td>
-    </tr>
-    <tr>
-      <td>TC002</td>
-      <td>Adicionar Entidade</td>
-      <td>✅</td>
-    </tr>
-    <tr>
-      <td>TC003</td>
-      <td>Atualizar Entidade</td>
-      <td>❌</td>
-    </tr>
-    <tr>
-      <td>TC004</td>
-      <td>Buscar Entidade</td>
-      <td>✅</td>
-    </tr>
-  </tbody>
-</table>
