@@ -77,6 +77,7 @@
 </ul>
 
 <p><strong>Entrada:</strong></p>
+
 ![image](https://github.com/user-attachments/assets/38ce6d89-2510-4e17-9f51-22b1fd878d1e)
 
 <p><strong>Saída Esperada:</strong> Mensagem de sucesso ao excluir o aluno.</p>
@@ -197,6 +198,7 @@
 </ul>
 
 <p><strong>Entrada:</strong></p>
+
 ![image](https://github.com/user-attachments/assets/23a5eead-0511-4818-9fba-2f00d0c39f1a)
 
 <p><strong>Saída Esperada:</strong> Mensagem de sucesso ao excluir o professor.</p>
@@ -210,16 +212,20 @@
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de professores cadastrados no sistema.</li>
   <li><strong>Pré-condições:</strong> O sistema deve ter professores cadastrados.</li>
-  <li><strong>Passos para Reproduzir:</strong></li>
-  <ol>
-    <li>Selecionar a opção “Buscar Professor”.</li>
-    <li>Inserir os dados de busca.</li>
-    <li>Confirmar a busca.</li>
-  </ol>
-  <li><strong>Entrada:</strong> Dados parciais ou completos do professor.</li>
-  <li><strong>Saída Esperada:</strong> Lista de professores correspondentes.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+<ol>
+  <li>Selecionar a opção “Buscar Professor”.</li>
+  <li>Inserir os dados de busca.</li>
+  <li>Confirmar a busca.</li>
+</ol>
+<p><strong>Entrada:</strong></p>
+
+![image](https://github.com/user-attachments/assets/6a4d0195-b6bd-4a9c-be19-53b19ee0936c)
+
+<p><strong>Saída Esperada:</strong> Lista de professores correspondentes.</p>
+<p><strong>Saída Obtida:</strong> Realizando a busca pelo nome funciona, mas pelo número de registro não!.</p>
+
+<p><strong>Status:❌ (Reprovado)</p>
 
 <hr>
 
@@ -229,14 +235,21 @@
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Cadastrar Entidade”.</li>
+    <li>Selecionar a opção “Nova Entidade”.</li>
     <li>Inserir os dados da entidade.</li>
     <li>Confirmar o cadastro.</li>
   </ol>
-  <li><strong>Entrada:</strong> Dados válidos da entidade.</li>
-  <li><strong>Saída Esperada:</strong> Mensagem de sucesso.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+<p><strong>Entrada:</strong></p>
+
+![image](https://github.com/user-attachments/assets/02941822-e0dd-47ec-8ea1-5faf34df7e2e)
+
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/d5d285ed-86d3-4e98-b5a9-96ce6413d4d0)
+
+<p><strong>Status:</strong> ✅ (Aprovado)</p>
 
 <hr>
 
@@ -260,17 +273,26 @@
 
 <h3><strong>UC011 - Apagar Entidade - Fluxo Principal</strong></h3>
 <ul>
-  <li><strong>Descrição:</strong> Testa a exclusão de uma entidade cadastrada.</li>
-  <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrada.</li>
+  <li><strong>Descrição:</strong> Testa a exclusão de uma entidade cadastrado.</li>
+  <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrado.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
-    <li>Selecionar a opção “Apagar Entidade”.</li>
-    <li>Confirmar a exclusão.</li>
+<li>Selecionar a opção de "Excluir Entidade" no sistema.</li>
+<li>Buscar a entidade desejada na tela apresentada pelo sistema</li>
+<li>Selecionar para apagar o registro da entidade</li>
+<li>Realizar a confirmação da exclusão</li>
+<li>Verificar a mensagem de sucesso</li>
   </ol>
-  <li><strong>Entrada:</strong> Número de registro da entidade.</li>
-  <li><strong>Saída Esperada:</strong> Confirmação da exclusão.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+
+<p><strong>Entrada:</strong></p>
+
+![image](https://github.com/user-attachments/assets/23a5eead-0511-4818-9fba-2f00d0c39f1a)
+
+<p><strong>Saída Esperada:</strong> Mensagem de sucesso ao excluir a entidade.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Não existe a opção apagar uma entidade!</strong></p>
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
@@ -281,13 +303,20 @@
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
     <li>Selecionar a opção “Buscar Entidade”.</li>
-    <li>Inserir os dados de busca.</li>
+    <li>Inserir o nome da entidade para busca.</li>
     <li>Confirmar a busca.</li>
   </ol>
-  <li><strong>Entrada:</strong> Dados parciais ou completos da entidade.</li>
-  <li><strong>Saída Esperada:</strong> Lista de entidades correspondentes.</li>
-  <li><strong>Status:</strong> ✅ (Aprovado) / ❌ (Reprovado)</li>
 </ul>
+<p><strong>Entrada:</strong></p>
+
+![image](https://github.com/user-attachments/assets/25bf660b-b047-46a8-bfc1-15f5b502a1a1)
+
+<p><strong>Saída Esperada:</strong> Lista de entidades correspondentes.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/395815fa-7015-4d88-8837-af2f925f341a)
+
+<p><strong>Status:</strong>❌ (Reprovado)</p>
 
 <hr>
 
