@@ -175,7 +175,7 @@
 
 <h3><strong>UC002 - Atualizar Aluno - Fluxo Alternativo</strong></h3>
 <ul>
-  <li><strong>Descrição:</strong> Testa o fluxo alternativo de atualizar aluno inserindo dados inválidos.</li>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de atualizar retirando dados obrigatórios do cadastro do aluno.</li>
   <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
   <li><strong>Passos para Reproduzir:</strong></li>
   <ol>
@@ -398,6 +398,91 @@
 <p><strong>Saída Obtida:</strong></p>
 <p><strong>Seguindo o fluxo, a busca por número de registro não funcionou corretamente, parando o fluxo neste ponto abaixo</strong></p>
 <img src="https://github.com/user-attachments/assets/e00153d7-ddaa-4016-81fe-1470e19799a8" alt="Resultado da busca">
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente com busca pelo número de registro do professor.</li>
+  <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Seleciona a opção “Editar Professor” no sistema;</li>
+    <li>O Sistema exibe a tela de atualização de professores;</li>
+    <li>Inserir no sistema o número de registro do professor a ser atualizado ou seleciona o registro do professor;</li>
+    <li>O Sistema exibe os dados do Professor a ser atualizado;</li>
+    <li>Inserir dados inválidos do Professor;</li>
+    <li>Selecionar a opção “Atualizar”;</li>
+    <li>O Sistema informa que o registro do aluno foi atualizado com sucesso;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados válidos para atualização</p>
+
+![image](https://github.com/user-attachments/assets/22471dc3-da22-44c3-b306-0f074eeb00a4)
+
+<p><strong>Saída Esperada:</strong> Mensagem de atualização realizada com sucesso.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/7209eefc-9fdd-4c5f-a4e9-c16dbb1b9ce2)
+
+<p><strong>Status:</strong> ✅ (Aprovado)</p>
+
+<hr>
+
+<h3><strong>UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente com dados inválidos.</li>
+  <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Editar Professor” no sistema;</li>
+    <li>O Sistema exibe a tela de atualização de professores;</li>
+    <li>Inserir no sistema o número de registro do professor a ser atualizado ou seleciona o registro do professor;</li>
+    <li>O Sistema exibe os dados do Professor a ser atualizado;</li>
+    <li>Inserir dados inválidos do Professor;</li>
+    <li>Selecionar a opção “Atualizar”;</li>
+    <li>O Sistema informa que existem dados inválidos para realizar a atualização do registro do Professor;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados inválidos para atualização</p>
+
+![image](https://github.com/user-attachments/assets/5b6970e2-68dd-44d4-acd2-2cdf381de570)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados inválidos para realizar a atualização</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/fb7d48ae-f1b7-4a5a-ba13-fc240e15a8bc)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC006 - Atualizar Professor - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de atualizar professor retirando dados obrigatórios.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Editar Professor” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de professores;</li>
+    <li>Retirar dados obrigatórios do cadastro do professor.</li>
+    <li>Selecionar a opção “Atualizar”;</li>
+    <li>O Sistema exibe que dados obrigatórios não constam no cadastro;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Retirar dados obrigatórios do cadastro como nome, CPF e/ou RG do professor</p>
+
+![image](https://github.com/user-attachments/assets/9288b495-b942-4e80-b526-322f815994e8)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados obrigatórios não informado.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/1c2739fe-461b-4d02-bca8-3c9a9384715a)
 
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
