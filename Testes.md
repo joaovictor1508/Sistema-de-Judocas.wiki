@@ -48,7 +48,7 @@
   </ol>
 </ul>
 
-<p><strong>Entrada:</strong> Dados válidos do aluno</p>
+<p><strong>Entrada:</strong> Dados inválidos do aluno</p>
 
 ![image](https://github.com/user-attachments/assets/93d7de6b-aaa8-43ae-95fc-99641a4824ee)
 
@@ -125,9 +125,9 @@
     <li>O Sistema exibe a tela de atualização de alunos;</li>
     <li>Inserir no sistema o número de registro do aluno a ser atualizado ou seleciona o registro do aluno;</li>
     <li>O Sistema exibe os dados do Aluno a ser atualizado;</li>
-    <li>Inserir dados inválidos do Aluno;</li>
-    <li>O Secretário seleciona a opção “Atualizar”;</li>
-    <li>O Sistema informa que o registro do aluno foi atualizado com sucessoo;</li>
+    <li>Inserir dados válidos do Aluno;</li>
+    <li>Selecionar a opção “Atualizar”;</li>
+    <li>O Sistema informa que o registro do aluno foi atualizado com sucesso;</li>
   </ol>
 </ul>
 
@@ -513,6 +513,30 @@
 
 <hr>
 
+<h3><strong>UC007 - Apagar Professor - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a opção de cancelar exclusão de um professor cadastrado.</li>
+  <li><strong>Pré-condições:</strong> O professor deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+<li>Selecionar a opção de "Excluir Professor" no sistema.</li>
+<li>Buscar o professor desejado na tela apresentada pelo sistema</li>
+<li>Selecionar para apagar o registro do professor</li>
+<li>Realizar o cancelamento da exclusão</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong></p>
+
+![image](https://github.com/user-attachments/assets/38ce6d89-2510-4e17-9f51-22b1fd878d1e)
+
+<p><strong>Saída Esperada:</strong> Retornar a ação antes da exclusão do registro do professor.</p>
+<p><strong>Saída Obtida:</strong></p>
+<p><strong>Não existe a opção apagar um professor para ter a possibilidade de cancelar a ação!</strong></p>
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
 <h3><strong>UC008 - Buscar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de professores cadastrados no sistema.</li>
@@ -531,6 +555,33 @@
 <p><strong>Saída Obtida:</strong> Realizando a busca pelo nome funciona, mas pelo número de registro não!.</p>
 
 <p><strong>Status:❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC008 - Buscar Professor - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a mensagem do sistema quando não encontra registros pelo filtro.</li>
+  <li><strong>Pré-condições:</strong> O sistema deve ter professores cadastrados.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Buscar Professor”.</li>
+    <li>Inserir nome do professor ou o número de registro que não tenha cadastrado para realizar a busca.</li>
+    <li>Confirmar a busca.</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados não existente de professores cadastrado.</p>
+
+![image](https://github.com/user-attachments/assets/9a860a6c-98c7-4b04-872a-2ffe69ceba42)
+
+<p><strong>Saída Esperada:</strong> Mensagem de nenhum professor encontrado.</p>
+
+<p><strong>Saída Obtida:</strong></p>
+<p>Nenhuma mensagem foi mostrada em tela, apenas não apareceu registro.</p>
+
+![image](https://github.com/user-attachments/assets/4080743b-84e6-4b36-a241-60a5cbdbb553)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
@@ -558,6 +609,60 @@
 
 <hr>
 
+<h3><strong>UC009 - Adicionar Entidade - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de cadastro de uma nova entidade inserindo dados inválidos.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Nova Entidade” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de entidades;</li>
+    <li>Inserir dados inválidos da Entidade no sistema;</li>
+    <li>Selecionar a opção “Cadastrar”;</li>
+    <li>O Sistema exibe que existem dados inválidos no formulário de cadastro da nova entidade;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados inválidos da entidade</p>
+
+![image](https://github.com/user-attachments/assets/271c966e-ee22-4b3b-8dc8-1cbe494725c9)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados inválidos informados</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/eebb9686-8cef-44d1-8a0d-bd2edbf54cf5)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC009 - Adicionar Entidade - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de campos obrigatórios no cadastro de entidades não preenchidos.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Nova Entidade” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro de entidades;</li>
+    <li>Não inserir dados obrigatórios no formulário como nome e/ou CNPJ.</li>
+    <li>Selecionar a opção “Cadastrar”;</li>
+    <li>O Sistema exibe que existem os campos obrigatórios não foram informados e marca-os;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados obrigatórios não preenchidos da entidade</p>
+
+![image](https://github.com/user-attachments/assets/708fbe87-2d66-438c-b15b-ac2576a5b7bd)
+
+<p><strong>Saída Esperada:</strong> Mensagem de campos obrigatórios não preenchidos.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/5c008cfe-6d14-486c-8a3f-625e3d5c370c)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
 <h3><strong>UC010 - Atualizar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de uma entidade existente.</li>
@@ -582,6 +687,90 @@
 
 <p><strong>Status:</strong>❌ (Reprovado)</p>
 
+<hr>
+
+<h3><strong>UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de uma entidade existente com busca pelo número de registro da entidade.</li>
+  <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>O Secretário seleciona a opção “Editar Entidades” no sistema;</li>
+    <li>O Sistema exibe a tela de atualização de entidades;</li>
+    <li>Inserir no sistema o número de registro da a ser atualizado;</li>
+    <li>O Sistema exibe os dados da Entidade a ser atualizado;</li>
+    <li>Inserir dados válidos da Entidade;</li>
+    <li>Selecionar a opção “Atualizar”;</li>
+    <li>O Sistema informa que o registro da entidade foi atualizado com sucesso;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Buscar entidade pelo número de registro</p>
+
+![image](https://github.com/user-attachments/assets/b4f49c86-4c8e-4da7-b5fc-83717df781e9)
+
+<p><strong>Saída Esperada:</strong> Entidade encontrada pelo número de registro para atualização.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+<p><strong>Não existe a opção de buscar pelo número de registro da entidade!</p>
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa a atualização de dados de uma entidade existente com dados inválidos.</li>
+  <li><strong>Pré-condições:</strong> A entidade deve estar previamente cadastrado.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>O Secretário seleciona a opção “Editar Entidade” no sistema;</li>
+    <li>O Sistema exibe a tela de atualização de entidades;</li>
+    <li>Inserir no sistema o número de registro da entidade, nome ou selecionar a entidade desejada;</li>
+    <li>O Sistema exibe os dados da Entidade a ser atualizado;</li>
+    <li>Inserir dados inválidos da entidade;</li>
+    <li>Selecionar a opção “Atualizar”;</li>
+    <li>O Sistema informa que existem dados inválidos para realizar a atualização do registro da Entidade;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Dados inválidos para atualização</p>
+
+![image](https://github.com/user-attachments/assets/f874b61a-5893-4382-8a3b-0194a3d6a84e)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados inválidos para realizar a atualização</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/e30f9527-39b3-4dfc-8848-5dc99a755f67)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<h3><strong>UC010 - Atualizar Entidade - Fluxo Alternativo</strong></h3>
+<ul>
+  <li><strong>Descrição:</strong> Testa o fluxo alternativo de atualizar retirando dados obrigatórios do cadastro da entidade.</li>
+  <li><strong>Pré-condições:</strong> O secretário deve ter acesso à tela inicial do sistema.</li>
+  <li><strong>Passos para Reproduzir:</strong></li>
+  <ol>
+    <li>Selecionar a opção “Editar Entidade” do sistema;</li>
+    <li>O Sistema exibe a tela de cadastro das entidades;</li>
+    <li>Retirar dados obrigatórios do cadastro da entidade.</li>
+    <li>Selecionar a opção “Atualizar”;</li>
+    <li>O Sistema exibe que dados obrigatórios não constam no cadastro;</li>
+  </ol>
+</ul>
+
+<p><strong>Entrada:</strong> Retirar dados obrigatórios do cadastro como nome da entidade e/ou CNPJ.</p>
+
+![image](https://github.com/user-attachments/assets/0563b64b-780e-4dc8-8810-a3d7589f5c2c)
+
+<p><strong>Saída Esperada:</strong> Mensagem de dados obrigatórios não informado.</p>
+<p><strong>Saída Obtida:</strong></p>
+
+![image](https://github.com/user-attachments/assets/f63e696d-acaf-4edd-b7ae-e9a75367dd8d)
+
+<p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
 
