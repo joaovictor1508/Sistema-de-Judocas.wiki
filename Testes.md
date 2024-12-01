@@ -308,6 +308,31 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
+<hr>
+
 <h3><strong>T4UC002 - Atualizar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um aluno existente.</li>
@@ -420,6 +445,53 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Principal 1</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 4</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 3</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 5</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+<tr>
+   <td>Cenário 6</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+   <td>Fluxo Alternativo 3</td>
+</tr>
+</table>
+
+<hr>
+
 <h3><strong>T8UC003 - Apagar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de um aluno cadastrado.</li>
@@ -469,6 +541,25 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+<hr>
 <h3><strong>T10UC004 - Buscar Aluno - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de alunos cadastrados no sistema.</li>
@@ -519,6 +610,25 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+<hr>
 
 <h3><strong>T12UC005 - Adicionar Professor - Fluxo Principal</strong></h3>
 <ul>
@@ -598,6 +708,30 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
+<hr>
 <h3><strong>T15UC006 - Atualizar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a atualização de dados de um professor existente.</li>
@@ -708,6 +842,30 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
+<hr>
 <h3><strong>T19UC007 - Apagar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de um professor cadastrado.</li>
@@ -757,6 +915,26 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+<hr>
+
 <h3><strong>T21UC008 - Buscar Professor - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a busca de professores cadastrados no sistema.</li>
@@ -802,6 +980,26 @@
 ![image](https://github.com/user-attachments/assets/4080743b-84e6-4b36-a241-60a5cbdbb553)
 
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
+
+<hr>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
 
 <hr>
 
@@ -881,6 +1079,30 @@
 
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
+<hr>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
 <hr>
 
 <h3><strong>T26UC010 - Atualizar Entidade - Fluxo Principal</strong></h3>
@@ -994,6 +1216,35 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+<tr>
+   <td>Cenário 4</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 3</td>
+</tr>
+</table>
+<hr>
+
 <h3><strong>T30UC011 - Apagar Entidade - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a exclusão de uma entidade cadastrado.</li>
@@ -1041,6 +1292,25 @@
 <p><strong>Não existe a opção apagar uma entidade para ter a possibilidade de cancelar a ação!</strong></p>
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
+<hr>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
 <hr>
 
 <h3><strong>T32UC012 - Buscar Entidade - Fluxo Principal</strong></h3>
@@ -1094,6 +1364,26 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+<hr>
+
 <h3><strong>T34UC013 - Emitir Relatórios - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a funcionalidade de emissão de relatórios.</li>
@@ -1115,6 +1405,20 @@
 
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
+<hr>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+</table>
 <hr>
 
 <h3><strong>T35UC014 - Emitir Carteira de Filiado - Fluxo Principal</strong></h3>
@@ -1140,6 +1444,25 @@
 
 <hr>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+<hr>
+
 <h3><strong>T36UC015 - Relatório de Aniversariantes do Mês - Fluxo Principal</strong></h3>
 <ul>
   <li><strong>Descrição:</strong> Testa a geração de relatório com os aniversariantes do mês.</li>
@@ -1160,4 +1483,17 @@
 
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
+<hr>
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+</table>
 <hr>
