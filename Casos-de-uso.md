@@ -196,13 +196,13 @@
    <td></td>
 </tr>
 <tr>
-   <td>Cenário 4</td>
+   <td>Cenário 5</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 1</td>
    <td>Fluxo Alternativo 2</td>
 </tr>
 <tr>
-   <td>Cenário 5</td>
+   <td>Cenário 6</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 1</td>
    <td>Fluxo Alternativo 3</td>
@@ -268,6 +268,23 @@
   </tbody>
 </table>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
 
 
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
@@ -327,6 +344,24 @@
       <td>O Sistema retorna a lista de alunos encontrados ou uma mensagem de erro.</td>
     </tr>
   </tbody>
+</table>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
 </table>
 
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
@@ -396,6 +431,29 @@
       <td>O Sistema confirma a filiação do Professor e emite o número de filiado.</td>
     </tr>
   </tbody>
+</table>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
 </table>
 
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
@@ -468,6 +526,29 @@
   </tbody>
 </table>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
   <thead>
     <tr>
@@ -525,6 +606,24 @@
       <td>O sistema exclui o registro do professor selecionado.</td>
     </tr>
   </tbody>
+</table>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
 </table>
 
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
@@ -586,6 +685,25 @@
   </tbody>
 </table>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
   <thead>
     <tr>
@@ -646,6 +764,29 @@
       <td>Adiciona uma nova entidade no sistema.</td>
     </tr>
   </tbody>
+</table>
+
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
 </table>
 
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
@@ -715,6 +856,34 @@
   </tbody>
 </table>
 
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td></td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+<tr>
+   <td>Cenário 3</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 2</td>
+</tr>
+<tr>
+   <td>Cenário 4</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 3</td>
+</tr>
+</table>
+
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
   <thead>
     <tr>
@@ -774,6 +943,19 @@
   </tbody>
 </table>
 
+<table>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
   <thead>
     <tr>
@@ -829,6 +1011,19 @@
   </tbody>
 </table>
 
+<table>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
   <thead>
     <tr>
@@ -877,6 +1072,14 @@
       <td>Relatório gerado pelo sistema.</td>
     </tr>
   </tbody>
+</table>
+
+<table>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
 </table>
 
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
@@ -933,6 +1136,19 @@
   </tbody>
 </table>
 
+<table>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
 <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse; width: 100%; text-align: left;">
   <thead>
     <tr>
@@ -981,4 +1197,12 @@
       <td>Relatório de aniversariantes gerado.</td>
     </tr>
   </tbody>
+</table>
+
+<table>
+<tr>
+   <td>Cenário 1</td>
+   <td>Fluxo Principal</td>
+   <td></td>
+</tr>
 </table>
