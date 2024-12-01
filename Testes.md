@@ -1,3 +1,4 @@
+
 <h1>🧪 <strong>Testes de Casos de Uso</strong></h1>
 
 <hr>
@@ -308,6 +309,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -328,6 +330,34 @@
    <td>Cenário 3</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+   <td>3</td>
+</tr>
+<tr>
+   <td>Dados válidos</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Dados obrigatórios</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Aluno cadastrado</td>
+   <td>Aluno não cadastrado</td>
+   <td>Aluno não cadastrado</td>
 </tr>
 </table>
 
@@ -445,6 +475,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -461,7 +492,7 @@
 <tr>
    <td>Cenário 2</td>
    <td>Fluxo Principal</td>
-   <td>Fluxo Principal 1</td>
+   <td>Fluxo Alternativo 1</td>
    <td></td>
 </tr>
 <tr>
@@ -476,17 +507,44 @@
    <td>Fluxo Alternativo 3</td>
    <td></td>
 </tr>
+</table>
+
+### Tabela de decisão
+<table>
 <tr>
-   <td>Cenário 5</td>
-   <td>Fluxo Principal</td>
-   <td>Fluxo Alternativo 1</td>
-   <td>Fluxo Alternativo 2</td>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+   <td>3</td>
+   <td>4</td>
 </tr>
 <tr>
-   <td>Cenário 6</td>
-   <td>Fluxo Principal</td>
-   <td>Fluxo Alternativo 1</td>
-   <td>Fluxo Alternativo 3</td>
+   <td>Dados válidos</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Dados obrigatórios</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Aluno tem registro</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Aluno atualizado</td>
+   <td>Aluno não atualizado</td>
+   <td>Aluno não atualizado</td>
+   <td>Aluno não atualizado</td>
 </tr>
 </table>
 
@@ -541,6 +599,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -556,6 +615,25 @@
    <td>Cenário 2</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Confirma exclusão</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Aluno excluído</td>
+   <td>Aluno não excluído</td>
 </tr>
 </table>
 
@@ -610,6 +688,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -625,6 +704,25 @@
    <td>Cenário 2</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Aluno cadastrado</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Encontra aluno</td>
+   <td>Não encontra aluno</td>
 </tr>
 </table>
 
@@ -708,6 +806,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -725,9 +824,37 @@
    <td>Fluxo Alternativo 1</td>
 </tr>
 <tr>
-   <td>Cenário 2</td>
+   <td>Cenário 3</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+   <td>3</td>
+</tr>
+<tr>
+   <td>Dados válidos</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Dados obrigatórios</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Professor cadastrado</td>
+   <td>Professor não cadastrado</td>
+   <td>Professor não cadastrado</td>
 </tr>
 </table>
 
@@ -842,6 +969,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -859,9 +987,48 @@
    <td>Fluxo Alternativo 1</td>
 </tr>
 <tr>
-   <td>Cenário 2</td>
+   <td>Cenário 3</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+   <td>3</td>
+   <td>4</td>
+</tr>
+<tr>
+   <td>Dados válidos</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Dados obrigatórios</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Professor tem registro</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Professor atualizado</td>
+   <td>Professor não atualizado</td>
+   <td>Professor não atualizado</td>
+   <td>Professor não atualizado</td>
 </tr>
 </table>
 
@@ -915,6 +1082,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -930,6 +1098,25 @@
    <td>Cenário 2</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Confirma exclusão</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Professor excluído</td>
+   <td>Professor não excluído</td>
 </tr>
 </table>
 
@@ -983,6 +1170,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -998,6 +1186,25 @@
    <td>Cenário 2</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Professor cadastrado</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Encontra professor </td>
+   <td>Não encontra professor </td>
 </tr>
 </table>
 
@@ -1081,6 +1288,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -1101,6 +1309,34 @@
    <td>Cenário 3</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 2</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+   <td>3</td>
+</tr>
+<tr>
+   <td>Dados válidos</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Dados obrigatórios</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Entidade cadastrado</td>
+   <td>Entidade não cadastrado</td>
+   <td>Entidade não cadastrado</td>
 </tr>
 </table>
 <hr>
@@ -1216,6 +1452,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -1243,6 +1480,47 @@
    <td>Fluxo Alternativo 3</td>
 </tr>
 </table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+   <td>3</td>
+   <td>4</td>
+</tr>
+<tr>
+   <td>Dados válidos</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Dados obrigatórios</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+   <td>Sim</td>
+</tr>
+<tr>
+   <td>Entidade tem registro</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Entidade atualizada</td>
+   <td>Entidade não atualizada</td>
+   <td>Entidade não atualizada</td>
+   <td>Entidade não atualizada</td>
+</tr>
+</table>
+
+
 <hr>
 
 <h3><strong>T30UC011 - Apagar Entidade - Fluxo Principal</strong></h3>
@@ -1294,6 +1572,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -1311,6 +1590,26 @@
    <td>Fluxo Alternativo 1</td>
 </tr>
 </table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Confirma exclusão</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Entidade excluída</td>
+   <td>Entidade não excluída</td>
+</tr>
+</table>
+
 <hr>
 
 <h3><strong>T32UC012 - Buscar Entidade - Fluxo Principal</strong></h3>
@@ -1364,6 +1663,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -1379,6 +1679,25 @@
    <td>Cenário 2</td>
    <td>Fluxo Principal</td>
    <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Entidade cadastrado</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Encontra entidade </td>
+   <td>Não encontra entidade</td>
 </tr>
 </table>
 
@@ -1407,6 +1726,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -1417,6 +1737,30 @@
    <td>Cenário 1</td>
    <td>Fluxo Principal</td>
    <td></td>
+</tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
+</table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Existe registro</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Gera relatório</td>
+   <td>Não gera relatório</td>
 </tr>
 </table>
 <hr>
@@ -1444,6 +1788,7 @@
 
 <hr>
 
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -1461,6 +1806,26 @@
    <td>Fluxo Alternativo 1</td>
 </tr>
 </table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Cadastro completo</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Emite carteira</td>
+   <td>Não emite carteira</td>
+</tr>
+</table>
+
 <hr>
 
 <h3><strong>T36UC015 - Relatório de Aniversariantes do Mês - Fluxo Principal</strong></h3>
@@ -1484,6 +1849,8 @@
 <p><strong>Status:</strong> ❌ (Reprovado)</p>
 
 <hr>
+
+### Tabela de cenários
 <table>
 <tr>
    <td>ID Cenário</td>
@@ -1495,5 +1862,30 @@
    <td>Fluxo Principal</td>
    <td></td>
 </tr>
+<tr>
+   <td>Cenário 2</td>
+   <td>Fluxo Principal</td>
+   <td>Fluxo Alternativo 1</td>
+</tr>
 </table>
+
+### Tabela de decisão
+<table>
+<tr>
+   <td>ID Cenário</td>
+   <td>1</td>
+   <td>2</td>
+</tr>
+<tr>
+   <td>Possui aniversariantes no mês</td>
+   <td>Sim</td>
+   <td>Não</td>
+</tr>
+<tr>
+   <td>Pós condição</td>
+   <td>Emite relatório</td>
+   <td>Não emite relatório</td>
+</tr>
+</table>
+
 <hr>
