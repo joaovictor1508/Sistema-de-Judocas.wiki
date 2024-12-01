@@ -3,4 +3,4 @@
 ---
 
 ## 📊 **Diagrama de Domínio**
-![image](https://github.com/user-attachments/assets/4b08de8e-bd64-4bd8-84e1-70d51ed8b78d)
+![diagramaDominio](https://github.com/user-attachments/assets/65c9af13-9120-45b1-a354-cfefd594bc95)
