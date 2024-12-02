@@ -799,8 +799,8 @@
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
 <td>
-4.a Sem registro no banco de dados.
-4.a.1. O sistema informa que não existem registros para realizar a impressão.<br/></td>
+4.a Sem registro no banco de dados.<br>
+4.a.1. O sistema informa que não existem registros para realizar a impressão.<br></td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
