@@ -560,15 +560,12 @@
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
       <td>
-4.a. O secretário desiste do novo cadastro.<br/>
-4.a.1 O secretário seleciona a opção cancelar o novo cadastro.<br/>
-
-5.b. O secretário informa dados incorretos no cadastro da nova entidade.<br/>
-5.b.1 O sistema informa ao secretário que existem dados incorretos.<br/>
-5.b.2 O secretário ajusta os dados incorretos.<br/>
-5.b.3. O secretário seleciona a opção para salvar o novo cadastro.<br/>
-5.b.4. O sistema salva o novo cadastro da entidade.<br/>
-5.b.5. O sistema informa ao secretário que a nova entidade foi cadastrada com sucesso.<br/>
+4.a Dados inválidos foram fornecidos<br>
+&nbsp;&nbsp;&nbsp;4.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>
+&nbsp;&nbsp;&nbsp;4.a.2 Retorna para o passo 3.<br>
+4.b Dados obrigatórios não foram fornecidos<br>
+&nbsp;&nbsp;&nbsp;4.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>
+&nbsp;&nbsp;&nbsp;4.b.2 Retorna para o passo 3.
 </td>
     </tr>
     <tr>
@@ -801,6 +798,9 @@
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
+<td>
+4.a Sem registro no banco de dados.
+4.a.1. O sistema informa que não existem registros para realizar a impressão.<br/></td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
@@ -904,7 +904,10 @@
     </tr>
     <tr>
       <td><strong>Fluxo Alternativo</strong></td>
-      <td></td>
+      <td>
+2.a Sem aniversariantes no mês<br>
+2.a.1. O sistema informa que não existem alunos e/ou professores que fazem aniversário no mês atual.<br>
+</td>
     </tr>
     <tr>
       <td><strong>Pós-condições</strong></td>
